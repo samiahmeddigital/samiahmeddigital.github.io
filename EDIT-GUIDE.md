@@ -1,10 +1,10 @@
 # এডিট গাইড
 
 ## একবারের সেটআপ
-1. GitHub-এ **public** রিপোজিটরি বানাও। নাম হতে হবে `<তোমার-ইউজারনেম>.github.io` (যেমন `samiahmedseo.github.io`)।
+1. GitHub-এ **public** রিপোজিটরি বানাও। নাম হতে হবে `<তোমার-ইউজারনেম>.github.io` (যেমন `samiahmeddigital.github.io`)।
 2. এই ফোল্ডারের সব ফাইল ওই রিপোতে আপলোড করো (branch: `main`)।
 3. Settings → Pages → Source: **GitHub Actions** সিলেক্ট করো।
-4. `content/settings.json` এ `site_url` তোমার আসল URL দাও (যেমন `https://samiahmedseo.github.io`)।
+4. `content/settings.json` এ `site_url` তোমার আসল URL দাও (যেমন `https://samiahmeddigital.github.io`)।
 5. ফর্মের জন্য https://web3forms.com এ তোমার ইমেইল দিয়ে access key নাও, `web3forms_key` এ বসাও।
 6. Google Search Console → URL prefix property → HTML tag verification code `google_site_verification` এ বসাও। তারপর `https://.../sitemap.xml` সাবমিট করো।
 
