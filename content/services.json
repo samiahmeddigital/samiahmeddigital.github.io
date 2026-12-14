@@ -39,6 +39,14 @@
     "wix-website-design",
     "laravel-website-development"
    ]
+  },
+  {
+   "name": "Paid Ads & Tracking",
+   "slugs": [
+    "meta-ads-management",
+    "google-ads-management",
+    "conversion-tracking-setup"
+   ]
   }
  ],
  "home_map": [
@@ -48,7 +56,8 @@
   "technical-seo-services",
   "seo-content-writing-services",
   "seo-audit-services",
-  "website-design-services"
+  "website-design-services",
+  "meta-ads-management"
  ],
  "kw_map": {
   "Best SEO Expert for Hire": "seo-consulting",
@@ -2000,6 +2009,335 @@
    ],
    "short": "Custom Laravel sites and web apps built clean and SEO friendly.",
    "defn": "Laravel website development builds custom websites and web applications on the Laravel PHP framework, for projects that need features a normal template cannot provide."
+  },
+  {
+   "slug": "meta-ads-management",
+   "name": "Meta Ads Management",
+   "kw": "Meta ads management",
+   "title": "Meta Ads Management: Facebook and Instagram Ads | Sami Ahmed Digital",
+   "desc": "Meta ads management for Facebook and Instagram. Campaign setup, creative testing, tracking and monthly reporting focused on leads and sales, not vanity numbers.",
+   "h1a": "Meta ads",
+   "h1b": "management",
+   "lead": "Facebook and Instagram ads built around one goal: more leads and sales at a cost your business can afford, with tracking you can trust.",
+   "intro": [
+    "Meta ads can bring customers quickly, but they also waste budget quickly when the offer, audience and tracking are not set up properly. I plan each campaign around your offer, your margins and the action you want, such as a call, a form or a purchase.",
+    "I set up the account structure, build and test creatives, and make sure conversions are tracked correctly with the Meta Pixel and the Conversions API where it fits. You get clear reports that show spend, leads or sales and cost per result.",
+    "I do not promise a fixed return. Results depend on your offer, price, market and budget. What I promise is careful testing, honest reporting and decisions based on data."
+   ],
+   "inc": [
+    [
+     "Account and campaign setup",
+     "Business Manager, pixel, events and a clean campaign structure."
+    ],
+    [
+     "Audience and offer planning",
+     "Who to target and what to say, based on your customers and margins."
+    ],
+    [
+     "Creative testing",
+     "Image, video and copy variations tested against each other."
+    ],
+    [
+     "Tracking and Conversions API",
+     "Reliable conversion tracking so the numbers can be trusted."
+    ],
+    [
+     "Lead forms and landing pages",
+     "Instant forms or landing page advice to turn clicks into enquiries."
+    ],
+    [
+     "Retargeting",
+     "Follow up with people who visited, messaged or watched."
+    ],
+    [
+     "Budget management",
+     "Spend moved to what works and cut from what does not."
+    ],
+    [
+     "Monthly reporting",
+     "Plain English reports with cost per lead or sale and next steps."
+    ]
+   ],
+   "proc": [
+    [
+     "Discovery",
+     "Your offer, margins, target customer and goal are clarified."
+    ],
+    [
+     "Tracking setup",
+     "Pixel, events and conversion tracking are checked and fixed."
+    ],
+    [
+     "Launch",
+     "Campaigns go live with a small, controlled test budget."
+    ],
+    [
+     "Test",
+     "Creatives, audiences and offers are compared on real data."
+    ],
+    [
+     "Optimize",
+     "Budget moves to the best performers, weak ads are paused."
+    ],
+    [
+     "Report",
+     "Monthly summary and a plan for the next month."
+    ]
+   ],
+   "who": [
+    "Local service businesses wanting more enquiries",
+    "Ecommerce stores selling on Facebook and Instagram",
+    "Real estate, education and appointment based businesses",
+    "Brands whose current ads spend money without clear results",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "How much ad budget do I need?",
+     "It depends on your market and goal. I will suggest a test budget after learning about your offer, and we scale only when the data supports it."
+    ],
+    [
+     "Do you guarantee sales or a certain ROAS?",
+     "No. Nobody can honestly guarantee that. I focus on proper setup, testing and reporting so decisions are based on data."
+    ],
+    [
+     "Do I pay the ad spend to you?",
+     "No. Ad spend is paid directly to Meta from your own ad account. My fee is separate."
+    ],
+    [
+     "Can you fix my existing ad account?",
+     "Yes. I can audit the account, tracking and campaigns and fix what is wasting budget."
+    ],
+    [
+     "Do you also do SEO and website work?",
+     "Yes. Ads, SEO and a fast landing page work best together, so I can handle all three."
+    ]
+   ],
+   "rel": [
+    "conversion-tracking-setup",
+    "google-ads-management",
+    "website-design-services"
+   ],
+   "short": "Facebook and Instagram ads with clean tracking and honest reporting.",
+   "defn": "Meta ads management is the planning, running and optimizing of paid campaigns on Facebook and Instagram so a business gets more leads or sales at a controlled cost."
+  },
+  {
+   "slug": "google-ads-management",
+   "name": "Google Ads Management",
+   "kw": "Google Ads management",
+   "title": "Google Ads Management: Search and Local Ads | Sami Ahmed Digital",
+   "desc": "Google Ads management for businesses that want customers who are searching right now. Keyword research, campaign setup, conversion tracking and clear monthly reports.",
+   "h1a": "Google Ads",
+   "h1b": "management",
+   "lead": "Reach people who are already searching for what you sell, with campaigns built around real keywords, clean tracking and a landing page that converts.",
+   "intro": [
+    "Google Ads puts your business in front of customers at the moment they search. That is powerful, but poor keyword choices, broad targeting and weak landing pages burn budget fast.",
+    "I research the keywords your customers use, structure campaigns so each ad matches the search, add negative keywords to cut waste, and track calls, forms and sales so you know what each click is worth.",
+    "Ads and SEO support each other. Ads give faster visibility while SEO builds lasting traffic, so I plan them together when it makes sense for your budget."
+   ],
+   "inc": [
+    [
+     "Keyword research",
+     "Search terms with real intent and a realistic cost."
+    ],
+    [
+     "Search campaign setup",
+     "Tight ad groups, clear ads and the right match types."
+    ],
+    [
+     "Negative keywords",
+     "Ongoing cleanup so budget is not spent on the wrong searches."
+    ],
+    [
+     "Ad copy and extensions",
+     "Headlines, descriptions and extensions that fit the search."
+    ],
+    [
+     "Conversion tracking",
+     "Calls, forms and purchases tracked with Google tag or GA4."
+    ],
+    [
+     "Landing page advice",
+     "Changes that help visitors take action."
+    ],
+    [
+     "Local and Performance Max",
+     "Local service campaigns and Performance Max where suitable."
+    ],
+    [
+     "Monthly reporting",
+     "Spend, conversions, cost per lead and a plan for next month."
+    ]
+   ],
+   "proc": [
+    [
+     "Audit and goals",
+     "Existing account, tracking and goals are reviewed."
+    ],
+    [
+     "Research",
+     "Keywords, competitors and search intent are mapped."
+    ],
+    [
+     "Build",
+     "Campaigns, ads and tracking are set up."
+    ],
+    [
+     "Launch",
+     "Go live with controlled budgets."
+    ],
+    [
+     "Optimize",
+     "Search terms, bids and ads are improved every week."
+    ],
+    [
+     "Report",
+     "A clear monthly report and next steps."
+    ]
+   ],
+   "who": [
+    "Local service businesses such as roofing, HVAC and plumbing",
+    "Ecommerce stores and online services",
+    "Businesses that need leads faster than SEO alone can give",
+    "Accounts that spend money without clear conversions",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "How soon can Google Ads bring leads?",
+     "Campaigns can start getting clicks soon after launch, but good results usually need a few weeks of testing and cleanup."
+    ],
+    [
+     "Do you guarantee a certain cost per lead?",
+     "No. Cost depends on your market and competition. I focus on setup, testing and honest reporting."
+    ],
+    [
+     "Who pays Google?",
+     "You pay Google directly from your own account. My fee is separate."
+    ],
+    [
+     "Should I choose Google Ads or SEO?",
+     "Ads give faster visibility and SEO gives lasting traffic. Many businesses benefit from both, and I can help you decide based on budget."
+    ],
+    [
+     "Can you audit my current Google Ads account?",
+     "Yes. I check structure, keywords, search terms, tracking and ad quality, then list the fixes."
+    ]
+   ],
+   "rel": [
+    "conversion-tracking-setup",
+    "meta-ads-management",
+    "local-seo-services"
+   ],
+   "short": "Search and local ads that reach customers who are ready to act.",
+   "defn": "Google Ads management is the setup and ongoing optimization of paid search and other Google campaigns so a business appears when customers search and pays only for clicks."
+  },
+  {
+   "slug": "conversion-tracking-setup",
+   "name": "Conversion Tracking Setup",
+   "kw": "conversion tracking setup",
+   "title": "Conversion Tracking Setup: GA4, Tag Manager, Meta Pixel | Sami Ahmed Digital",
+   "desc": "Conversion tracking setup with GA4, Google Tag Manager, Google Ads and Meta Pixel with Conversions API, so you know which marketing brings calls, leads and sales.",
+   "h1a": "Conversion",
+   "h1b": "tracking setup",
+   "lead": "If you cannot measure calls, forms and sales, you cannot improve them. I set up tracking you can trust across your website and ad platforms.",
+   "intro": [
+    "Many businesses run SEO and ads without knowing which channel actually brings customers. The cause is usually missing or broken tracking, double counted events or lost data after browser privacy changes.",
+    "I set up GA4, Google Tag Manager, Google Ads conversions, the Meta Pixel and the Conversions API where it fits, then test every event so reports match reality.",
+    "You also get a simple dashboard or report showing leads, calls, sales and cost per result by channel."
+   ],
+   "inc": [
+    [
+     "GA4 setup",
+     "Properties, events and key conversions configured correctly."
+    ],
+    [
+     "Google Tag Manager",
+     "Clean container with documented tags and triggers."
+    ],
+    [
+     "Google Ads conversions",
+     "Form, call and purchase conversions linked to campaigns."
+    ],
+    [
+     "Meta Pixel and Conversions API",
+     "Browser and server side events for better data quality."
+    ],
+    [
+     "Call and WhatsApp tracking",
+     "Track clicks on phone and WhatsApp buttons."
+    ],
+    [
+     "Form tracking",
+     "Every form submit counted once and tested."
+    ],
+    [
+     "Search Console link",
+     "Connect search data with analytics."
+    ],
+    [
+     "Reporting dashboard",
+     "A simple view of leads and cost per result."
+    ]
+   ],
+   "proc": [
+    [
+     "Audit",
+     "Existing tags and events are checked."
+    ],
+    [
+     "Plan",
+     "The conversions that matter to your business are listed."
+    ],
+    [
+     "Implement",
+     "Tags, events and platform conversions are built."
+    ],
+    [
+     "Test",
+     "Each event is tested in real conditions."
+    ],
+    [
+     "Document",
+     "You receive a short document of what tracks what."
+    ],
+    [
+     "Monitor",
+     "A follow up check after launch."
+    ]
+   ],
+   "who": [
+    "Businesses running Google or Meta ads",
+    "Websites with unreliable analytics",
+    "Stores that need purchase tracking",
+    "Agencies needing a tracking specialist",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "Why do my ad platform numbers not match my sales?",
+     "Common causes are missing events, duplicates, attribution differences and blocked browser data. A proper setup reduces the gap but never removes it completely."
+    ],
+    [
+     "What is the Conversions API?",
+     "It sends conversion events from your server to Meta, which helps when browser tracking is blocked."
+    ],
+    [
+     "Do I need Google Tag Manager?",
+     "It is not required, but it makes tracking easier to manage and change safely."
+    ],
+    [
+     "Can you fix tracking on my existing site?",
+     "Yes. I audit what is installed, remove duplicates and rebuild what is broken."
+    ]
+   ],
+   "rel": [
+    "meta-ads-management",
+    "google-ads-management",
+    "technical-seo-services"
+   ],
+   "short": "GA4, Tag Manager, Google Ads and Meta tracking set up and tested.",
+   "defn": "Conversion tracking is the setup that records valuable actions on your website, such as calls, form submissions and purchases, and ties them to the marketing channel that caused them."
   }
  ]
 }

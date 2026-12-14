@@ -1,4 +1,4 @@
-# Sami Ahmed website (static site on GitHub Pages)
+# Sami Ahmed Digital website (static site on GitHub Pages)
 
 Content lives in `content/`, the generator in `generator/`. On every push to `main`,
 GitHub Actions runs `python generator/build_site.py` and publishes `dist/`.

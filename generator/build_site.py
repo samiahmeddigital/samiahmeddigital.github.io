@@ -44,6 +44,7 @@ LD["areaServed"]=["United States","United Kingdom","United Arab Emirates","Austr
 LD["founder"]["knowsAbout"]=["SEO expert","SEO consultant","AEO expert","Data driven SEO","Data driven digital marketing","Business development","Local SEO","GEO"]
 LD = json.dumps(LD)
 SERVICES = list(SERVICES)
+SERVICES.append(("Meta Ads, Google Ads & Tracking", "Paid campaigns on Facebook, Instagram and Google with clean conversion tracking and honest reporting, so you know what each lead costs.", ["Meta Ads (Facebook and Instagram)", "Google Ads search and local campaigns", "GA4, Tag Manager and Meta Pixel setup", "Monthly reporting on cost per lead or sale"]))
 assert SERVICES[6][0].startswith("WordPress & Shopify")
 SERVICES[6] = ("Custom Website Design: WordPress, Shopify, Wix & Laravel", "Fast, modern websites and landing pages built to rank and convert from day one, on the platform that fits your business.",
   ["WordPress and Shopify websites", "Wix website design", "Custom websites built with Laravel", "Landing pages and full redesigns", "Mobile-first, speed-focused, SEO-ready"])
@@ -324,7 +325,7 @@ if(yt){var yl=false,po=yt.querySelector('.ytp'),car=d.getElementById('car'),trk=
  po.addEventListener('click',function(e){if(yt.classList.contains('blocked'))return;e.preventDefault();ytload(true)});
  if(car){var pv=car.querySelector('.cvp'),nx=car.querySelector('.cvn');pv.addEventListener('click',function(){trk.scrollBy({left:-trk.clientWidth*.8,behavior:'smooth'})});nx.addEventListener('click',function(){trk.scrollBy({left:trk.clientWidth*.8,behavior:'smooth'})})}
  if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();ytload(false)}},{threshold:.5}).observe(yt)}}
-var rot=d.getElementById('rot');if(rot){var FULL=rot.textContent,W=['Rank on Google','Get Cited by AI','Increase Calls','Generate Qualified Leads'],wi=0,ci=0,del=false;
+var rot=d.getElementById('rot');if(rot){var FULL=rot.textContent,W=['Rank on Google','Get Cited by AI','Launch a Website That Converts','Run Smarter Ads','Generate Qualified Leads'],wi=0,ci=0,del=false;
 if(rm){rot.textContent=FULL}else{(function tick(){var wd=W[wi];if(!del){ci++;rot.textContent=wd.slice(0,ci);if(ci===wd.length){del=true;return setTimeout(tick,1700)}return setTimeout(tick,60)}ci--;rot.textContent=wd.slice(0,ci);if(ci===0){del=false;wi=(wi+1)%W.length;return setTimeout(tick,350)}setTimeout(tick,28)})()}}
 })();
 """.replace('__WA__', WA)
@@ -478,6 +479,22 @@ import blog as BLOGM, seo as SEOM
 CSS += BLOGM.BLOG_CSS + """
 .defn{max-width:820px;margin:18px 0 0;padding:14px 18px;border-left:4px solid var(--lime);background:rgba(205,255,82,.22);border-radius:0 14px 14px 0;font-size:17px;line-height:1.6}
 """
+CSS += """
+.logo{display:inline-flex;align-items:center}.lg{display:inline-flex;align-items:center;gap:10px;line-height:1}.lgm{width:40px;height:40px;flex:0 0 40px}
+.lt{display:flex;flex-direction:column;gap:3px}.lt b{font-family:"Anton",sans-serif;font-weight:400;font-size:21px;letter-spacing:.04em;color:var(--ink)}
+.lt small{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.42em;color:var(--ink);opacity:.75;padding-left:2px}
+.fg .logo{font-size:inherit}.fg .lgm{width:48px;height:48px;flex-basis:48px}.fg .lt b{font-size:26px}
+.nx-g{grid-template-columns:repeat(5,1fr)!important;gap:14px!important}
+.cband{margin:0 auto;max-width:1100px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;background:#023125;color:#f4ffd9;border-radius:28px;padding:34px 38px}
+.cband h2{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(26px,3.2vw,40px);text-transform:uppercase;margin:0 0 6px;color:#f4ffd9}.cband p{margin:0;opacity:.85;max-width:560px}
+.cband .cta{margin:0;display:flex;flex-wrap:wrap;gap:12px}
+.sbar{display:none}
+@media(max-width:700px){.lt b{font-size:18px}.lgm{width:34px;height:34px;flex-basis:34px}.lt small{font-size:11px;letter-spacing:.34em}
+.sbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(2,49,37,.96);backdrop-filter:blur(8px)}
+.sbar a{flex:1;text-align:center;font-weight:800;font-size:14px;padding:13px 8px;border-radius:99px;text-transform:uppercase;letter-spacing:.03em}
+.sbar .w{background:#25D366;color:#06301a}.sbar .a{background:#CDFF52;color:#023125}
+body{padding-bottom:70px}.wafloat{display:none!important}}
+"""
 PAGES = [("index.html", "Home"), ("services.html", "Services"), ("results.html", "Results"), ("about.html", "About"), ("blog.html", "Blog"), ("faq.html", "FAQ"), ("quote.html", "Contact")]
 ARROW = '<span class="ar">↗</span>'
 
@@ -519,6 +536,7 @@ function go(u){var a=d.createElement('a');a.href=u;a.target='_blank';a.rel='noop
 d.getElementById('off').addEventListener('submit',function(e){e.preventDefault();var t=data();if(t)go('https://wa.me/__WA__?text='+encodeURIComponent(t))});
 d.getElementById('ofm').addEventListener('click',function(){var t=data();if(t)go('mailto:__EMAIL__?subject='+encodeURIComponent('Free offer request: '+v('ofo'))+'&body='+encodeURIComponent(t))});
 })();""".replace("__WA__",WA).replace("__EMAIL__",EMAIL).replace("__CJ__",open(os.path.join(HERE,"data","countries.json"),encoding="utf8").read())
+    SBAR = f'<div class="sbar"><a class="w" href="{wa_link("Hi Sami, I found your website and would like to talk.")}" target="_blank" rel="noopener">WhatsApp</a><a class="a" href="#" data-offer>Free audit</a></div>'
     def page(cur, title, desc, body, ld_extra=''):
         def mm_item(sl):
             v = BY[sl]; return f'<a href="{sl}.html">{esc(v["name"])}<small>{esc(v["short"])}</small></a>'
@@ -529,20 +547,20 @@ d.getElementById('ofm').addEventListener('click',function(){var t=data();if(t)go
         lis = "".join(
             (f'<li class="nx-has"><a href="services.html" class="nx-t {"on" if (f==cur or cur in {x["slug"]+".html" for x in SVC}) else ""}" aria-haspopup="true">Services<i></i></a><div class="nx-mm">{mega}</div></li>' if f=="services.html" else
              f'<li><a href="{f}" class="{"on" if f==cur else ""}">{t}</a></li>') for f, t in PAGES[1:])
-        nav = "" if embed else ('<nav class="nav"><div class="wrap nv"><a class="logo" href="index.html">./sami<i>.</i></a><ul>' + lis +
+        nav = "" if embed else ('<nav class="nav"><div class="wrap nv"><a class="logo" href="index.html" aria-label="Sami Ahmed Digital home"><span class="lg"><svg class="lgm" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#023125"/><text x="22" y="36" font-family="Anton,Impact,sans-serif" font-size="34" text-anchor="middle" fill="#CDFF52">S</text><circle cx="38" cy="35" r="3.4" fill="#CDFF52"/></svg><span class="lt"><b>SAMI AHMED</b><small>DIGITAL</small></span></span></a><ul>' + lis +
               f'</ul><div class="nx-r"><a class="btn dk nx-cta" href="quote.html">Start a project {ARROW}</a><button class="nx-b" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nxd"><i></i></button></div></div>{drawer}</nav>')
         NAVJS = '' if embed else """<script>(function(){var n=document.querySelector('.nav');if(!n)return;var b=n.querySelector('.nx-b');b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});
 var h=n.querySelector('.nx-has'),t=h.querySelector('.nx-t');t.addEventListener('click',function(e){if(window.matchMedia('(hover:none)').matches&&window.innerWidth>980&&!h.classList.contains('open')){e.preventDefault();h.classList.add('open')}});
 document.addEventListener('click',function(e){if(!h.contains(e.target))h.classList.remove('open')});document.addEventListener('keydown',function(e){if(e.key==='Escape'){h.classList.remove('open');n.classList.remove('open')}});})();</script>"""
         fsv = '<div class="fsv"><b>Services:</b>' + "".join(f'<a href="{L(v["slug"]+".html")}">{esc(v["name"])}</a>' for v in SVC) + '</div>'
-        foot = f'''<footer><div class="wrap"><div class="fg"><div><a class="logo" href="{L("index.html")}">./sami<i>.</i></a><p style="margin-top:8px;max-width:320px">SEO Strategist &amp; Business Growth Consultant. Serving clients worldwide.</p></div>
+        foot = f'''<footer><div class="wrap"><div class="fg"><div><a class="logo" href="{L("index.html")}" aria-label="Sami Ahmed Digital home"><span class="lg"><svg class="lgm" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#023125"/><text x="22" y="36" font-family="Anton,Impact,sans-serif" font-size="34" text-anchor="middle" fill="#CDFF52">S</text><circle cx="38" cy="35" r="3.4" fill="#CDFF52"/></svg><span class="lt"><b>SAMI AHMED</b><small>DIGITAL</small></span></span></a><p style="margin-top:8px;max-width:320px">Sami Ahmed Digital: SEO, AEO and GEO, website design, Meta Ads and Google Ads for businesses worldwide.</p></div>
 <div>{"".join(f'<a href="{L(f)}">{t}</a>' for f,t in PAGES)}</div>
 <div><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a><a href="{YT}" target="_blank" rel="noopener">YouTube</a><a href="{LINKTREE}" target="_blank" rel="noopener">Linktree</a></div>
 <div><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp +880 1897 750080</a><a href="mailto:{EMAIL}">{EMAIL}</a></div></div>
-{fsv}<div class="cp">© 2026 Sami Ahmed · Best SEO Expert · Best SEO Consultant · AEO &amp; GEO Specialist</div></div></footer>'''
+{fsv}<div class="cp">© 2026 Sami Ahmed Digital · SEO, AEO, GEO, Website Design &amp; Paid Ads</div></div></footer>'''
         return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
                 f'<title>{title}</title><meta name="description" content="{desc}"><script type="application/ld+json">{LD}</script>{ld_extra}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet"><style>{CSS}</style></head>'
-                f'<body>{nav}{body}{foot}{OFFER_HTML}<script>{JS}</script>{NAVJS}<script>{OFFER_JS}</script></body></html>')
+                f'<body>{nav}{body}{foot}{OFFER_HTML}{SBAR}<script>{JS}</script>{NAVJS}<script>{OFFER_JS}</script></body></html>')
 
     def contact(h="Ready to grow with <em>AI-powered SEO?</em>"):
         return f'''<section style="padding-top:0"><div class="dark"><div class="wrap ct" style="padding-block:100px"><div class="lbl" style="justify-content:center">Contact</div>
@@ -563,6 +581,7 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
                 rows += f'<div class="xr"><div class="xs">{inner}<span></span></div></div>'
         return f'<section><div class="wrap"><div class="lbl">Work Experience</div><h2 class="h2">Since 2021, helping businesses <em>grow online</em></h2><div class="xl">{rows}</div></div></section>'
 
+    CBAND = f'<div class="cband"><div><h2>Not sure where to start?</h2><p>Get a free audit of your website and Google presence. I will show what is holding you back and what to fix first.</p></div><div class="cta"><a class="btn gd" href="#" data-offer>Get my free audit</a><a class="btn ol" style="color:#f4ffd9;border-color:#f4ffd9" href="{wa_link("Hi Sami, I would like a free audit of my website.")}" target="_blank" rel="noopener">WhatsApp me</a><a class="btn ol" style="color:#f4ffd9;border-color:#f4ffd9" href="{L("quote.html")}">Request a quote</a></div></div>'
     out = {}
     # ---------- HOME ----------
     inds = "".join(f'<a class="ic" href="{L("quote.html")}"><span class="n">{i:02d}</span><span class="go">↗</span><h3>{esc(t)}</h3><p>{esc(d)}</p></a>' for i, (t, d) in enumerate(IND, 1))
@@ -581,15 +600,15 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
     wvblock_open = '<div class="wv' + ('' if _vid else ' wv1') + '"><div class="wvt">'
     wvblock_close = '</div>' + (f'<div class="wvv">{_vid}</div>' if _vid else '') + '</div>'
     home = f'''<header class="hero"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap hg"><div>
-<span class="badge"><i></i>Available for new projects · Working with clients worldwide</span>
+<span class="badge"><i></i>Available for new projects · SEO, Websites and Paid Ads · Clients worldwide</span>
 <div class="hi">Hi, I'm Sami Ahmed</div>
-<h1 class="big">SEO Expert &amp; AEO Consultant<br><span class="o">Ranking on Google and AI Search</span></h1>
-<p class="say">I help local, small, service businesses and brands <span id="rot">Rank on Google, Get Cited by AI, Increase Calls and Generate Qualified Leads</span></p>
-<p class="kws">Best SEO Consultant · Top-Rated SEO Specialist · Trusted AEO and GEO Expert · Data Driven Digital Marketer · Proven SEO Service · USA · UK · UAE · Australia · Netherlands · Bangladesh</p>
+<h1 class="big">SEO Expert &amp; Digital Growth Partner<br><span class="o">Google + AI Search + Websites + Paid Ads</span></h1>
+<p class="say">I help local, small, service businesses and brands <span id="rot">Rank on Google, Get Cited by AI, Launch a Website That Converts, Run Smarter Ads, Generate Qualified Leads</span></p>
+<p class="kws">Best SEO Consultant · Top-Rated SEO Specialist · Trusted AEO and GEO Expert · Data Driven Digital Marketer · Proven SEO Service · Website Design · Meta Ads · Google Ads · USA · UK · UAE · Australia · Netherlands · Bangladesh</p>
 <div class="cta"><a class="btn gd" href="{wa_link("Hi Sami, I would like a free SEO strategy call.")}" target="_blank" rel="noopener">Book a free strategy call {ARROW}</a><a class="btn ol" href="{L("services.html")}">View my services</a><a class="btn ol" href="#" data-offer>Get a free audit</a></div></div>
-<div class="pw"><div class="photo"><img src="{PHOTO}" alt="Sami Ahmed, best SEO expert, SEO consultant and AEO expert for hire"></div>
-<svg class="spin" viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#cp">SEO • AEO • GEO • AI SEARCH • LOCAL SEO •</textPath></text></svg>
-<div class="chip">5+ yrs<small>of SEO experience</small></div></div></div></header>
+<div class="pw"><div class="photo"><img src="{PHOTO}" alt="Sami Ahmed, SEO expert, AEO consultant and digital marketer"></div>
+<svg class="spin" viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#cp">SEO • AEO • GEO • ADS • WEB DESIGN •</textPath></text></svg>
+<div class="chip">5+ yrs<small>in digital marketing</small></div></div></div></header>
 <div class="mq"><div class="mt">{strip}{strip}{strip}{strip}</div></div>
 <section style="padding-top:30px"><div class="dark"><div class="wrap" style="padding-block:96px">{wvblock_open}<div class="lbl">( 01 ) Why me</div><h2 class="h2">SEO that drives <em>real impact</em></h2>
 <p class="lead">Ethical, data-driven SEO built for modern search and real business growth. Websites don't fail because of effort. They fail because of the wrong strategy.</p>
@@ -603,8 +622,9 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
 <section style="padding-top:0"><div class="wrap"><div class="cta"><a class="btn gd" href="{L("results.html")}">See all results {ARROW}</a></div></div></section>
 <section id="industries"><div class="wrap"><div class="lbl">( 02 ) Industries</div><h2 class="h2">Industry-based SEO for <em>your business type</em></h2>
 <p class="lead">I know how customers search in each industry, so your pages answer what they actually ask.</p><div class="g4">{inds}</div></div></section>
-<section><div class="wrap"><div class="lbl">( 03 ) Services</div><h2 class="h2">SEO services built to win in <em>Google, Maps &amp; AI search</em></h2>
+<section><div class="wrap"><div class="lbl">( 03 ) Services</div><h2 class="h2">Digital growth services: <em>SEO + AI search + websites + ads</em></h2>
 <p class="lead">No generic packages. Focused growth solutions that put your brand in front of customers when they search in 2026.</p><div class="sv">{svc}</div></div></section>
+<section style="padding-top:0"><div class="wrap">{CBAND}</div></section>
 <section style="padding-top:0"><div class="wrap"><div class="lbl">( 04 ) Process</div><h2 class="h2">How your SEO project <em>works</em></h2>
 <div class="pr"><div><b>01</b><h3>Audit</h3><p>Technical, content and competitor analysis to find what is holding your site back.</p></div><div><b>02</b><h3>Strategy</h3><p>A custom plan covering keywords, entities and AI search visibility.</p></div>
 <div><b>03</b><h3>Execution</h3><p>On-page, technical and authority work, done in line with Google's guidelines.</p></div><div><b>04</b><h3>Reporting</h3><p>A detailed monthly report on rankings, traffic and completed work.</p></div></div></div></section>
@@ -626,16 +646,16 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
 <section style="padding-top:0"><div class="qt"><div class="wrap"><p>My goal is not only a good ranking. It is to make your business <em>visible wherever people decide what to buy.</em></p><a class="btn gd" href="{L("about.html")}">Read my story {ARROW}</a></div></div></section>
 <section><div class="wrap"><div class="lbl">( 09 ) FAQ</div><h2 class="h2">SEO, AEO &amp; GEO: <em>common questions</em></h2>{faq(FAQ[:6])}<div class="cta" style="margin-top:34px"><a class="btn ol" href="{L("faq.html")}">Read the full FAQ {ARROW}</a></div></div></section>
 {contact()}'''
-    out["index.html"] = page("index.html", "Best SEO Expert & SEO Consultant for Hire | AEO, Data Driven SEO | Sami Ahmed",
-        "Hire Sami Ahmed, a data driven SEO expert, SEO consultant and AEO expert. Best SEO service for small and local businesses in the USA, UK, UAE, Australia, Netherlands and Bangladesh.", home)
+    out["index.html"] = page("index.html", "Sami Ahmed Digital | SEO, AEO, Website Design &amp; Paid Ads Expert",
+        "Sami Ahmed Digital offers SEO, AEO and GEO, website design, Meta Ads and Google Ads for local and service businesses worldwide. Free audit available.", home)
 
     # ---------- SERVICES HUB ----------
     hub = ""
     for g, lst in GROUPS:
         cards = "".join(f'<a class="bx sp-c" href="{L(x+".html")}"><h3>{esc(BY[x]["name"])}</h3><p>{esc(BY[x]["short"])}</p><span class="more">Learn more ↗</span></a>' for x in lst)
         hub += f'<div class="sp-hub"><div class="lbl">{g}</div><div class="g3">{cards}</div></div>'
-    sp = f'<section class="ph"><div class="wrap"><div class="lbl">Services</div><h1 class="h2">SEO services built to win in <em>Google, Maps &amp; AI search</em></h1><p class="lead">Pick a service to see what is included, how it works and answers to common questions. Every plan is custom for your business and market.</p></div></section><section style="padding-top:0"><div class="wrap">{hub}</div></section>' + contact()
-    out["services.html"] = page("services.html", "SEO Services: Local, Technical, AEO, GEO &amp; Ecommerce SEO | Sami Ahmed", "Explore SEO services by Sami Ahmed: local SEO, Google Business Profile, technical SEO, AEO, GEO, ecommerce SEO, content writing and website design.", sp)
+    sp = f'<section class="ph"><div class="wrap"><div class="lbl">Services</div><h1 class="h2">Digital marketing services: <em>SEO + AI search + websites + ads</em></h1><p class="lead">Pick a service to see what is included, how it works and answers to common questions. Every plan is custom for your business and market.</p></div></section><section style="padding-top:0"><div class="wrap">{hub}</div></section>' + contact()
+    out["services.html"] = page("services.html", "Digital Marketing Services: SEO, AEO, Websites, Meta &amp; Google Ads | Sami Ahmed", "Explore services by Sami Ahmed Digital: local SEO, technical SEO, AEO and GEO, ecommerce SEO, website design, Meta Ads, Google Ads and conversion tracking.", sp)
 
     # ---------- INDIVIDUAL SERVICE PAGES ----------
     import json as _j
@@ -685,10 +705,10 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
     out["results.html"]=page("results.html","SEO Results: Google Growth &amp; ChatGPT, AI Overview Rankings | Sami Ahmed","See real SEO results: Search Console growth in clicks and impressions, plus client brands recommended by ChatGPT and cited in Google AI Overviews.",rp,'<script type="application/ld+json">'+_j2.dumps(rld,ensure_ascii=False)+'</script>')
 
     # ---------- ABOUT ----------
-    ap = f'''<section class="ph"><div class="wrap"><div class="lbl">About</div><h2 class="h2">About <em>Sami Ahmed</em></h2><p class="lead">SEO Strategist &amp; Business Growth Consultant | AI Search &amp; Agentic SEO Specialist</p></div></section>
+    ap = f'''<section class="ph"><div class="wrap"><div class="lbl">About</div><h2 class="h2">About <em>Sami Ahmed</em></h2><p class="lead">SEO Strategist, AEO Specialist and Digital Growth Consultant | Websites and Paid Ads</p></div></section>
 <section style="padding-top:30px"><div class="wrap ab"><div class="photo" style="animation:none"><img src="{PHOTO2}" style="object-position:50% 38%" alt="Sami Ahmed working on a laptop, SEO strategist and growth consultant"></div><div>
 <p>Most businesses think SEO is about getting a good ranking. I think about what matters for a business: being seen, getting good leads, and growing in a way that lasts.</p>
-<p>I'm Sami Ahmed, an SEO Strategist and Growth Consultant helping brands grow through modern SEO, digital marketing and AI-powered search visibility. Since 2021, I have worked with businesses in different industries. I help them rank better, get leads from people who are truly interested, and build growth systems that do not rely only on paid ads.</p>
+<p>I'm Sami Ahmed, the founder of Sami Ahmed Digital. I am an SEO strategist and digital growth consultant helping brands grow through modern SEO, AI search visibility, website design and paid ads on Meta and Google. Since 2021, I have worked with businesses in different industries. I help them rank better, get leads from people who are truly interested, and build growth systems where search, website and ads work together.</p>
 <p>People no longer search only on Google. They find businesses through ChatGPT, Gemini, Perplexity, AI Overviews, voice search and maps before they decide to buy. So my approach blends classic SEO with newer methods: SEO strategy, Semantic SEO, GEO, AEO, AI search visibility, local SEO, website optimization and full digital marketing growth strategy.</p>
 <p>My goal is not only a good ranking. It is to make your business visible wherever people decide what to buy.</p>
 <div class="cta"><a class="btn gd" href="{wa_link("Hi Sami, I would like to talk about my website.")}" target="_blank" rel="noopener">Talk on WhatsApp {ARROW}</a><a class="btn ol" href="{L("services.html")}">See services</a></div></div></div></section>

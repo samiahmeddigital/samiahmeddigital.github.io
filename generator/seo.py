@@ -6,7 +6,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TITLES = {
  "faq.html": ("SEO, AEO and GEO FAQs: Pricing, Timelines and Results | Sami Ahmed",
               "Straight answers about SEO, AEO and GEO services, how long results take, pricing, and how I work with clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh."),
- "quote.html": ("Request a Quote or Free SEO Audit | Sami Ahmed",
+ "quote.html": ("Request a Quote or Free Audit | Sami Ahmed Digital",
                 "Tell me about your business and get a custom SEO, AEO and GEO plan with clear pricing. A free audit is available, and I reply within one working day."),
 }
 BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-User", "Claude-SearchBot", "Google-Extended", "Applebot-Extended", "CCBot", "Bingbot", "Googlebot"]
@@ -53,12 +53,12 @@ def finalize(pages, S, posts, css, out_dir):
     founder = old.get("founder", {})
     sameas = [S["linkedin"], S["youtube"], S["linktree"]]
     person = {"@type": "Person", "@id": base + "/#person", "name": S["person_name"], "url": base + "/about", "image": base + portrait,
-              "jobTitle": founder.get("jobTitle", "SEO Strategist & Business Growth Consultant"), "email": S["email"], "knowsAbout": founder.get("knowsAbout", []),
+              "jobTitle": "SEO Strategist and Digital Marketing Consultant", "email": S["email"], "knowsAbout": list(founder.get("knowsAbout", [])) + ["Website design", "Meta Ads", "Google Ads", "Conversion tracking", "Answer engine optimization", "Generative engine optimization"],
               "knowsLanguage": founder.get("knowsLanguage", ["English", "Bengali"]), "sameAs": sameas, "worksFor": {"@id": base + "/#business"}}
     business = {"@type": "ProfessionalService", "@id": base + "/#business", "name": S["business_name"], "url": base + "/", "image": base + portrait,
-                "logo": base + "/assets/logo.png", "description": old.get("description", ""), "areaServed": old.get("areaServed", []), "serviceType": old.get("serviceType", []),
+                "logo": base + "/assets/logo.png", "description": "Sami Ahmed Digital is a digital marketing business run by Sami Ahmed. It offers SEO, AEO and GEO, website design, Meta Ads, Google Ads and conversion tracking for businesses in the USA, UK, UAE, Australia, the Netherlands and Bangladesh.", "areaServed": old.get("areaServed", []), "serviceType": ["SEO", "Answer engine optimization", "Generative engine optimization", "Local SEO", "Website design", "Meta Ads management", "Google Ads management", "Conversion tracking setup"], "alternateName": ["Sami Ahmed"],
                 "founder": {"@id": base + "/#person"}, "email": S["email"], "telephone": old.get("telephone", ""), "sameAs": sameas}
-    website = {"@type": "WebSite", "@id": base + "/#website", "url": base + "/", "name": S["person_name"], "alternateName": S["business_name"], "publisher": {"@id": base + "/#business"}, "inLanguage": "en"}
+    website = {"@type": "WebSite", "@id": base + "/#website", "url": base + "/", "name": S["person_name"], "alternateName": ["Sami Ahmed", "Sami Ahmed SEO"], "publisher": {"@id": base + "/#business"}, "inLanguage": "en"}
     PT = {"about.html": "AboutPage", "quote.html": "ContactPage", "results.html": "CollectionPage", "faq.html": "FAQPage-skip"}
 
     sitemap = []
@@ -66,6 +66,7 @@ def finalize(pages, S, posts, css, out_dir):
     for path, h in pages.items():
         is404 = path == "404.html"
         url = url_of(path, base)
+        h = re.sub(r"\| Sami Ahmed(?=</title>)", "| Sami Ahmed Digital", h)
         # links -> clean root-absolute
         def lk(m):
             q, v = m.group(1), m.group(2)
@@ -115,7 +116,7 @@ def finalize(pages, S, posts, css, out_dir):
         extra += (f'<meta name="author" content="{html.escape(S["person_name"])}"><meta name="theme-color" content="#023125">'
                   f'<meta property="og:type" content="{og_type}"><meta property="og:site_name" content="{html.escape(S["person_name"])}"><meta property="og:locale" content="en_US">'
                   f'<meta property="og:title" content="{html.escape(tt)}"><meta property="og:description" content="{html.escape(dd)}"><meta property="og:url" content="{url}">'
-                  f'<meta property="og:image" content="{base}/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Sami Ahmed, SEO, AEO and GEO specialist">'
+                  f'<meta property="og:image" content="{base}/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Sami Ahmed Digital, SEO, AEO, website design and paid ads">'
                   f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{html.escape(tt)}"><meta name="twitter:description" content="{html.escape(dd)}"><meta name="twitter:image" content="{base}/assets/og.jpg">'
                   f'<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Sami Ahmed blog" href="{base}/feed.xml">')
         if S.get("google_site_verification"):
@@ -153,7 +154,7 @@ def finalize(pages, S, posts, css, out_dir):
     open(os.path.join(out_dir, "robots.txt"), "w").write(rb)
     # llms.txt
     svc = [(p, re.search(r"<title>(.*?)</title>", out[p]).group(1).split(" | ")[0]) for p in out if re.match(r"^[a-z0-9-]+\.html$", p) and p not in ("index.html", "about.html", "faq.html", "quote.html", "results.html", "services.html", "404.html", "blog.html")]
-    ll = (f"# {S['person_name']}\n\n> {S['person_name']} is an SEO strategist and AEO and GEO consultant. He helps local, service and ecommerce businesses rank on Google, Google Maps and AI search tools such as ChatGPT, Gemini and Perplexity. Clients are mainly in the USA, UK, UAE, Australia, the Netherlands and Bangladesh.\n\n"
+    ll = (f"# {S['person_name']}\n\n> {S['person_name']} runs Sami Ahmed Digital, offering SEO, AEO and GEO, website design, Meta Ads and Google Ads. He helps local, service and ecommerce businesses rank on Google, Google Maps and AI search tools such as ChatGPT, Gemini and Perplexity, and grow with paid ads. Clients are mainly in the USA, UK, UAE, Australia, the Netherlands and Bangladesh.\n\n"
           f"## Main pages\n- [About]({base}/about): background, experience and approach\n- [Services]({base}/services): all SEO, AEO, GEO and website design services\n- [Results]({base}/results): Google Search Console, Google Business Profile and AI search results\n- [FAQ]({base}/faq): pricing, timelines and process\n- [Blog]({base}/blog/): guides on SEO, AEO and GEO\n- [Contact]({base}/quote): request a quote\n\n"
           "## Services\n" + "".join(f"- [{n}]({base}/{p[:-5]})\n" for p, n in sorted(svc)) +
           ("\n## Articles\n" + "".join(f"- [{p['title']}]({base}/blog/{p['slug']}/): {p['desc']}\n" for p in posts) if posts else "") +
