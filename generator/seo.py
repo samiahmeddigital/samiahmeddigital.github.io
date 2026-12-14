@@ -16,6 +16,10 @@ def url_of(path, base):
     if path.endswith("/index.html"): return base + "/" + path[:-len("index.html")]
     return base + "/" + path[:-5]
 
+TITLE_OVERRIDE = {'blog/seo-vs-aeo-vs-geo/index.html': 'SEO vs AEO vs GEO: What Is the Difference? | Sami Ahmed', 'blog/what-is-answer-engine-optimization/index.html': 'What Is Answer Engine Optimization (AEO)? | Sami Ahmed', 'aeo-geo-audit.html': 'AEO & GEO Audit: AI Search Visibility | Sami Ahmed', 'answer-engine-optimization.html': 'Answer Engine Optimization (AEO) Services | Sami Ahmed', 'conversion-tracking-setup.html': 'Conversion Tracking Setup: GA4 & Pixel | Sami Ahmed', 'ecommerce-seo-services.html': 'Ecommerce SEO Services | Sami Ahmed Digital', 'faq.html': 'Digital Marketing FAQs: SEO, Web & Ads | Sami Ahmed', 'generative-engine-optimization.html': 'Generative Engine Optimization (GEO) | Sami Ahmed', 'index.html': 'Sami Ahmed Digital | SEO, AEO, Web Design & Ads Expert', 'keyword-research-services.html': 'Keyword Research Services | Sami Ahmed Digital', 'laravel-website-development.html': 'Laravel Website Development | Sami Ahmed Digital', 'local-seo-services.html': 'Local SEO Services: Maps & Map Pack | Sami Ahmed', 'meta-ads-management.html': 'Meta Ads Management (Facebook & Instagram) | Sami Ahmed', 'on-page-seo-services.html': 'On-Page SEO Services | Sami Ahmed Digital', 'results.html': 'SEO, AI Search & Maps Results | Sami Ahmed Digital', 'semantic-seo-services.html': 'Semantic SEO Services | Sami Ahmed Digital', 'seo-audit-services.html': 'SEO Audit Services | Sami Ahmed Digital', 'seo-consulting.html': 'SEO Consultant & SEO Consulting | Sami Ahmed Digital', 'seo-content-writing-services.html': 'SEO Content Writing Services | Sami Ahmed Digital', 'services.html': 'Digital Marketing Services: SEO, Web & Ads | Sami Ahmed', 'shopify-seo-services.html': 'Shopify SEO Services | Sami Ahmed Digital', 'shopify-website-design.html': 'Shopify Website Design Services | Sami Ahmed Digital', 'technical-seo-services.html': 'Technical SEO Services | Sami Ahmed Digital', 'website-design-services.html': 'Website Design Services (WordPress, Shopify) | Sami Ahmed', 'wix-website-design.html': 'Wix Website Design Services | Sami Ahmed Digital', 'wordpress-website-design.html': 'WordPress Website Design | Sami Ahmed Digital', 'google-ads-management.html': 'Google Ads Management | Sami Ahmed Digital', 'about.html': 'About Sami Ahmed | SEO & Digital Marketing Expert'}
+
+DESC_OVERRIDE = {'blog/seo-vs-aeo-vs-geo/index.html': 'SEO, AEO and GEO are related but not the same. See what each means, where they overlap and how a small business can approach all three.', 'blog/what-is-answer-engine-optimization/index.html': 'Answer engine optimization (AEO) means structuring content so Google and AI assistants can quote it as a direct answer. Learn how to start.', 'conversion-tracking-setup.html': 'Conversion tracking with GA4, Google Tag Manager, Google Ads and Meta Pixel with Conversions API, so you know what brings calls, leads and sales.', 'generative-engine-optimization.html': 'GEO services to help your brand get mentioned and cited by ChatGPT, Gemini, Perplexity and Google AI Overviews. No guarantees, real work.', 'website-design-services.html': 'Website design on WordPress, Shopify, Wix and Laravel. Fast, mobile first sites built with SEO, AEO and conversions in mind for businesses worldwide.'}
+
 def finalize(pages, S, posts, css, out_dir):
     base = S["site_url"].rstrip("/")
     date = os.environ.get("SITE_DATE") or S["last_updated"]
@@ -67,6 +71,8 @@ def finalize(pages, S, posts, css, out_dir):
         is404 = path == "404.html"
         url = url_of(path, base)
         h = re.sub(r"\| Sami Ahmed(?=</title>)", "| Sami Ahmed Digital", h)
+        if path in DESC_OVERRIDE: h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + html.escape(DESC_OVERRIDE[path]), h, count=1)
+        if path in TITLE_OVERRIDE: h = re.sub(r"<title>.*?</title>", "<title>" + html.escape(TITLE_OVERRIDE[path]) + "</title>", h, count=1, flags=re.S)
         # links -> clean root-absolute
         def lk(m):
             q, v = m.group(1), m.group(2)
@@ -104,6 +110,21 @@ def finalize(pages, S, posts, css, out_dir):
         if wp["@type"] == "FAQPage-skip": wp["@type"] = "WebPage"
         if not path.startswith("blog/") or path == "blog/index.html":
             graph.append(wp)
+        if not path.startswith("blog/") and not is404 and path != "index.html":
+            bc = re.search(r'class="sp-bc">(.*?)</div>', h, re.S)
+            crumbs = [("Home", base + "/")]
+            if bc:
+                parts = [x.strip() for x in re.sub(r"<a [^>]*>(.*?)</a>", r"\1", bc.group(1)).split(" / ")]
+                if len(parts) > 1 and parts[1] == "Services": crumbs.append(("Services", base + "/services"))
+                crumbs.append((parts[-1], url))
+            else:
+                crumbs.append((html.unescape(re.sub(r"<[^>]+>", "", t)).split(" | ")[0], url))
+            graph.append({"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]})
+            if bc and "Services" in bc.group(1) and path not in ("services.html",):
+                graph.append({"@type": "Service", "@id": url + "#service", "name": crumbs[-1][0], "url": url, "description": html.unescape(d), "provider": {"@id": base + "/#business"}, "areaServed": "Worldwide"})
+            qa = re.findall(r"<details><summary>(.*?)<i></i></summary><p>(.*?)</p></details>", h, re.S)
+            if qa:
+                graph.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [{"@type": "Question", "name": html.unescape(re.sub(r"<[^>]+>", "", q)), "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", an))}} for q, an in qa]})
         gl = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False) + "</script>"
         h = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: gl, h, count=1, flags=re.S)
         # head extras

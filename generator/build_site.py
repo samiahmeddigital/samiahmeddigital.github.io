@@ -370,6 +370,7 @@ def pick_grid(pid):
 import svcdata
 from svcdata import SVC, BY, GROUPS, HOME_MAP, KW_MAP, MARKETS
 CSS += """
+@media(max-width:900px){.fg a{padding:8px 0;margin-bottom:0}.sp-bc a,.sp-bc{display:inline-block;padding:6px 0}.sc2 a.more{display:inline-block;padding:12px 0}.bl-toc a{padding:8px 0}}
 .nx-has{position:static;padding:24px 0}.nav ul{align-items:center}
 .nav .nx-t i{display:inline-block;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-left:8px;transition:.3s}
 .nav .nx-has:hover .nx-t i,.nav .nx-has.open .nx-t i{transform:rotate(-135deg) translateY(-2px)}
