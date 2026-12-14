@@ -166,7 +166,7 @@ COUNTRIES = [
 ]
 
 EXP = [
- ("CreatoCore","SEO Manager","November 2024 - Present","United States",""),
+ ("CreatoCore","SEO Manager","November 2024 - December 2026","United States",""),
  ("Rent FYV - Car Sharing Marketplace","Search Engine Optimization Consultant","April 2026 - November 2026","United States","I worked remotely with Rent FYV, a US car sharing marketplace, as their SEO Consultant and SEO content writer. Most of my work was building website pages around semantic SEO, written to rank in search and to get picked up in AI Overviews and answer engines. I published and updated that content myself, and handled on-page and technical SEO along the way. I also worked on topical authority for the site, put together topical maps, and ran deep SEO audits to find what was holding pages back."),
  ("Insure Verify AI","SEO Specialist & Content Writer","April 2026 - November 2026","United States","Managed SEO and content strategy to improve organic visibility, strengthen website performance, and create search-focused content. Worked on keyword research, on-page SEO, content optimization, and technical improvements to support sustainable organic growth."),
  ("Clickital","AI Search Visibility & Local SEO Consultant","January 2025 - September 2026","United States","I work remotely with Clickital, a US marketing agency, as their Local SEO Specialist and Consultant. Most of my time goes into Google Business Profile: getting more organic calls, more profile interactions, more website clicks and more direction requests for local businesses. I also work on local map pack rankings and overall local visibility. On top of that, I write and publish GBP post captions and help out with technical SEO whenever a site needs it."),
