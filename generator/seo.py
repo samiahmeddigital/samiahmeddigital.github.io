@@ -167,6 +167,8 @@ def finalize(pages, S, posts, css, out_dir):
     items = "".join(f"<item><title>{html.escape(p['title'])}</title><link>{base}/blog/{p['slug']}/</link><guid>{base}/blog/{p['slug']}/</guid><pubDate>{p['date'].strftime('%a, %d %b %Y')} 00:00:00 +0000</pubDate><description>{html.escape(p['desc'])}</description></item>" for p in posts)
     open(os.path.join(out_dir, "feed.xml"), "w", encoding="utf8").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{html.escape(S["person_name"])} | SEO, AEO and GEO</title><link>{base}/blog/</link><description>Guides on SEO, AEO and GEO.</description>{items}</channel></rss>')
     open(os.path.join(out_dir, ".nojekyll"), "w").write("")
+    for vf in S.get("google_verification_files", []):
+        open(os.path.join(out_dir, vf), "w").write("google-site-verification: " + vf)
     cn = S.get("custom_domain", "")
     if cn: open(os.path.join(out_dir, "CNAME"), "w").write(cn + "\n")
     return len(out)
