@@ -4,8 +4,8 @@ import os, re, json, base64, hashlib, shutil, html, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 TITLES = {
- "faq.html": ("SEO, AEO and GEO FAQs: Pricing, Timelines and Results | Sami Ahmed",
-              "Straight answers about SEO, AEO and GEO services, how long results take, pricing, and how I work with clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh."),
+ "faq.html": ("Digital Marketing FAQs: SEO, Websites, Meta and Google Ads | Sami Ahmed Digital",
+              "Straight answers about SEO, AEO, GEO, website design, Meta Ads and Google Ads: pricing, timelines, results and how I work with clients worldwide."),
  "quote.html": ("Request a Quote or Free Audit | Sami Ahmed Digital",
                 "Tell me about your business and get a custom SEO, AEO and GEO plan with clear pricing. A free audit is available, and I reply within one working day."),
 }
@@ -109,6 +109,9 @@ def finalize(pages, S, posts, css, out_dir):
         # head extras
         og_type = "article" if (path.startswith("blog/") and path != "blog/index.html") else "website"
         tt = html.unescape(re.sub(r"<[^>]+>", "", t)); dd = html.unescape(d)
+        ogi = "/assets/og.jpg"; ogalt = "Sami Ahmed Digital, SEO, AEO, website design and paid ads"
+        mi = re.search(r'<img class="bl-cover" src="([^"]+)" alt="([^"]*)"', h)
+        if mi: ogi, ogalt = mi.group(1), html.unescape(mi.group(2))
         extra = ""
         if is404: extra += '<meta name="robots" content="noindex,follow">'
         else:
@@ -116,8 +119,8 @@ def finalize(pages, S, posts, css, out_dir):
         extra += (f'<meta name="author" content="{html.escape(S["person_name"])}"><meta name="theme-color" content="#023125">'
                   f'<meta property="og:type" content="{og_type}"><meta property="og:site_name" content="{html.escape(S["person_name"])}"><meta property="og:locale" content="en_US">'
                   f'<meta property="og:title" content="{html.escape(tt)}"><meta property="og:description" content="{html.escape(dd)}"><meta property="og:url" content="{url}">'
-                  f'<meta property="og:image" content="{base}/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Sami Ahmed Digital, SEO, AEO, website design and paid ads">'
-                  f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{html.escape(tt)}"><meta name="twitter:description" content="{html.escape(dd)}"><meta name="twitter:image" content="{base}/assets/og.jpg">'
+                  f'<meta property="og:image" content="{base}{ogi}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{html.escape(ogalt)}">'
+                  f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{html.escape(tt)}"><meta name="twitter:description" content="{html.escape(dd)}"><meta name="twitter:image" content="{base}{ogi}">'
                   f'<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Sami Ahmed blog" href="{base}/feed.xml">')
         if S.get("google_site_verification"):
             extra += f'<meta name="google-site-verification" content="{html.escape(S["google_site_verification"])}">'
@@ -131,7 +134,7 @@ def finalize(pages, S, posts, css, out_dir):
         head, tail = (h[:k], h[k:]) if k != -1 else ("", h)
         def lz(m):
             tag = m.group(0)
-            if "loading=" in tag: return tag
+            if "loading=" in tag or "fetchpriority" in tag: return tag
             return tag[:-1] + ' loading="lazy" decoding="async">'
         tail = re.sub(r"<img\b[^>]*>", lz, tail)
         head = re.sub(r"<img\b(?![^>]*fetchpriority)([^>]*)>", lambda m: m.group(0)[:-1] + ' fetchpriority="high">' if "hero" in head[:head.find(m.group(0))][-3000:] or True else m.group(0), head, count=0) if head else head

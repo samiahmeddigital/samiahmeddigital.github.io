@@ -67,7 +67,10 @@
   "Best AEO Expert": "answer-engine-optimization",
   "Best SEO Service": "services",
   "Best Business Developer": "about",
-  "SEO Expert in the USA, UK, UAE, Australia, Netherlands and Bangladesh": "local-seo-services"
+  "SEO Expert in the USA, UK, UAE, Australia, Netherlands and Bangladesh": "local-seo-services",
+  "Website Design Expert": "website-design-services",
+  "Meta Ads Expert": "meta-ads-management",
+  "Google Ads Expert": "google-ads-management"
  },
  "services": [
   {

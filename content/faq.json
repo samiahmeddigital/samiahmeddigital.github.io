@@ -1,38 +1,90 @@
 [
  {
-  "question": "What are AEO and GEO, and how do they differ from SEO?",
-  "answer": "SEO helps your pages rank in search results. AEO (Answer Engine Optimization) shapes content so it gives clear, direct answers. GEO (Generative Engine Optimization) helps AI tools like ChatGPT, Gemini and Perplexity trust and cite your brand. I combine all three so you show up wherever your customers search."
+  "question": "What services do you offer?",
+  "answer": "I offer SEO (local, technical, on-page, ecommerce and Shopify), AEO and GEO for AI search, website design on WordPress, Shopify, Wix and Laravel, Meta Ads, Google Ads and conversion tracking. You can start with one service or combine them."
  },
  {
-  "question": "Can SEO help my business appear in ChatGPT and Gemini?",
-  "answer": "Yes, it can improve your chances. AI tools pull from trusted, well-structured pages with clear entities, reviews and citations. I build those signals, though no one can promise a spot in an AI answer."
+  "question": "Do you guarantee rankings, leads or sales?",
+  "answer": "No. Google, Meta and AI tools control their own results, so nobody can honestly guarantee a position, a lead count or a return. I guarantee careful work, clear reporting and a plan built on proven methods and your real data."
  },
  {
-  "question": "How long does SEO take to show results?",
-  "answer": "Quick wins like fixing titles, indexing problems and Google Business Profile issues can show movement in weeks. Competitive keywords usually take three to six months of steady work."
+  "question": "How much do your services cost?",
+  "answer": "It depends on your market, competition, goals and the size of the project. Tell me about your business and I will send a custom plan and price. Ad spend is separate and is paid directly to Google or Meta."
  },
  {
-  "question": "Do you guarantee rankings?",
-  "answer": "No. Anyone who guarantees a ranking is hiding something, because Google controls the results. I guarantee honest work, clear reporting and a strategy built on proven methods."
- },
- {
-  "question": "How much does SEO cost?",
-  "answer": "It depends on your market, competition and goals. Tell me about your business and I will send a custom plan and price."
+  "question": "Can I start with a free audit?",
+  "answer": "Yes. Use the free audit button or message me on WhatsApp. I will review your website and Google presence and tell you what to fix first."
  },
  {
   "question": "Which countries do you work with?",
   "answer": "Most of my clients are in the USA, UK, UAE, Australia, the Netherlands and Bangladesh. I work remotely and communicate in English."
  },
  {
-  "question": "Do you work with WordPress, Shopify, Wix and Laravel?",
-  "answer": "Yes. I optimize and build on WordPress, Shopify, WooCommerce and Wix, and I build custom websites with Laravel."
+  "question": "Do you work on a project basis or monthly?",
+  "answer": "Both. Audits, website builds and ad setups usually work as projects. SEO and ad management usually work best as a monthly plan with a monthly report. You can also build a custom package."
  },
  {
-  "question": "What do I get each month?",
+  "question": "What are AEO and GEO, and how do they differ from SEO?",
+  "answer": "SEO helps your pages rank in search results. AEO (Answer Engine Optimization) shapes content so it gives clear, direct answers. GEO (Generative Engine Optimization) helps AI tools like ChatGPT, Gemini and Perplexity understand and mention your brand. I combine all three."
+ },
+ {
+  "question": "Can SEO help my business appear in ChatGPT and Gemini?",
+  "answer": "It can improve your chances. AI tools pull from trusted, well-structured pages with clear entities, reviews and mentions across the web. I build those signals, but no one can promise a place in an AI answer."
+ },
+ {
+  "question": "How long does SEO take to show results?",
+  "answer": "Quick wins like fixing titles, indexing problems and Google Business Profile issues can show movement in weeks. Competitive keywords usually take three to six months of steady work, and results vary by market."
+ },
+ {
+  "question": "Do you do local SEO and Google Business Profile optimization?",
+  "answer": "Yes. I optimize your Google Business Profile, build local service pages, improve citations and reviews, and help you compete in the Google Maps local pack."
+ },
+ {
+  "question": "Do you do SEO for SaaS and ecommerce brands?",
+  "answer": "Yes. For SaaS I focus on product, use case and comparison pages plus brand building. For ecommerce I work on category and product pages, site structure, speed and structured data on Shopify, WooCommerce and other platforms."
+ },
+ {
+  "question": "What do I get each month with SEO?",
   "answer": "A clear report on rankings, traffic and the work completed, plus the next steps. No jargon."
  },
  {
   "question": "Do you use black-hat or paid link schemes?",
   "answer": "Never. Everything follows Google's guidelines, because shortcuts can get a site penalized."
+ },
+ {
+  "question": "Do you build websites?",
+  "answer": "Yes. I design and build fast, mobile friendly business websites and landing pages on WordPress, Shopify, Wix and custom Laravel, with SEO built in from the start."
+ },
+ {
+  "question": "Which platform should I choose: WordPress, Shopify, Wix or Laravel?",
+  "answer": "WordPress suits most business and content sites. Shopify suits stores focused on selling. Wix suits simple sites you want to manage yourself. Laravel suits custom features such as portals and dashboards. I will recommend what fits your goal and budget."
+ },
+ {
+  "question": "Will my new website be SEO friendly?",
+  "answer": "Yes. I set up clean page structure, titles, headings, internal links, schema, speed and mobile layout, so the site can rank without a rebuild later."
+ },
+ {
+  "question": "Can you redesign my existing website without losing my rankings?",
+  "answer": "Yes. I plan the redesign with URL mapping, redirects, metadata checks and testing so existing rankings and traffic are protected as much as possible."
+ },
+ {
+  "question": "Do you manage Meta Ads (Facebook and Instagram ads)?",
+  "answer": "Yes. I plan campaigns, test creatives and audiences, set up tracking and report on cost per lead or sale. Ad spend is paid directly to Meta from your own account."
+ },
+ {
+  "question": "Do you manage Google Ads?",
+  "answer": "Yes. I handle keyword research, search and local campaigns, negative keywords, conversion tracking and reporting. Ad spend is paid directly to Google from your own account."
+ },
+ {
+  "question": "Should I invest in SEO or paid ads?",
+  "answer": "Ads bring faster visibility while SEO builds lasting traffic. Many businesses benefit from both. I will suggest a mix based on your budget, market and how quickly you need leads."
+ },
+ {
+  "question": "Can you fix my existing ad account or tracking?",
+  "answer": "Yes. I audit your campaigns and tracking, fix GA4, Tag Manager, Google Ads and Meta Pixel and Conversions API issues, and tell you what is wasting budget."
+ },
+ {
+  "question": "How do we get started?",
+  "answer": "Request a free audit, send a WhatsApp message or fill in the contact form. I will reply within one working day with next steps."
  }
 ]

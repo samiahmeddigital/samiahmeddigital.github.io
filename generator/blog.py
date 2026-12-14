@@ -27,7 +27,7 @@ def load_posts():
         up = fm.get("updated") or dt
         up = up if isinstance(up, (datetime.date, datetime.datetime)) else datetime.date.fromisoformat(str(up))
         posts.append(dict(slug=slug, title=fm["title"], desc=fm["description"], date=dt, updated=up, category=fm.get("category", "SEO"),
-                          image=fm.get("image"), takeaways=fm.get("takeaways") or [], faq=fm.get("faq") or [], sources=fm.get("sources") or [],
+                          image=fm.get("image"), image_alt=fm.get("image_alt") or fm["title"], takeaways=fm.get("takeaways") or [], faq=fm.get("faq") or [], sources=fm.get("sources") or [],
                           tags=fm.get("tags") or [], content=content, toc=toc, words=words, minutes=max(1, round(words / 220))))
     posts.sort(key=lambda p: p["date"], reverse=True)
     return posts
@@ -48,7 +48,7 @@ BLOG_CSS = """
 .bl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;margin-top:34px}
 .bl-card{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);background:rgba(255,255,255,.82);border-radius:24px;padding:26px;transition:.3s}.bl-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(2,49,37,.14)}
 .bl-card h2,.bl-card h3{font-size:24px;line-height:1.15;margin:0}.bl-card p{margin:0;color:var(--mut);font-size:16px}.bl-card small{color:var(--mut);font-size:14px;margin-top:auto}
-.bl-rel{margin-top:34px}.bl-rel .bl-grid{margin-top:14px}
+.bl-img{width:100%;height:auto;border-radius:16px;aspect-ratio:1200/630;object-fit:cover}.bl-cover{width:100%;height:auto;border-radius:22px;margin:0 0 26px;display:block}.bl-rel{margin-top:34px}.bl-rel .bl-grid{margin-top:14px}
 @media(max-width:700px){.bl-body{font-size:17px}.bl-au{flex-direction:column;text-align:center}}
 """
 
@@ -59,7 +59,7 @@ def build_blog(page, contact, S, author_img):
     pid = base + "/#person"
     # ---- index
     cards = "".join(
-        f'<a class="bl-card" href="/blog/{p["slug"]}/"><span class="bl-cat">{esc(p["category"])}</span><h2>{esc(p["title"])}</h2><p>{esc(p["desc"])}</p><small>{fmt(p["date"])} · {p["minutes"]} min read</small></a>'
+        f'<a class="bl-card" href="/blog/{p["slug"]}/">{(chr(60)+"img class=bl-img src="+p["image"]+" alt="+chr(34)+esc(p["image_alt"])+chr(34)+" width=1200 height=630 loading=lazy"+chr(62)) if p["image"] else ""}<span class="bl-cat">{esc(p["category"])}</span><h2>{esc(p["title"])}</h2><p>{esc(p["desc"])}</p><small>{fmt(p["date"])} · {p["minutes"]} min read</small></a>'
         for p in posts) or '<p class="lead">First articles are coming soon.</p>'
     body = (f'<section class="ph"><div class="wrap"><div class="lbl">Blog</div><h1 class="h2">SEO, AEO and GEO <em>insights</em></h1>'
             f'<p class="lead">Plain-English guides on ranking in Google, Maps and AI search, from hands-on client work.</p><div class="bl-grid">{cards}</div></div></section>' + contact("Want help <em>applying this?</em>"))
@@ -83,6 +83,7 @@ def build_blog(page, contact, S, author_img):
         src = ""
         if p["sources"]:
             src = '<section class="bl-src"><h2>Sources</h2><ul>' + "".join(f'<li><a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["title"])}</a></li>' for s in p["sources"]) + "</ul></section>"
+        cover = (f'<img class="bl-cover" src="{p["image"]}" alt="{esc(p["image_alt"])}" width="1200" height="630" fetchpriority="high">' if p["image"] else "")
         rel = [r for r in posts if r["slug"] != p["slug"]][:2]
         relh = ""
         if rel:
@@ -94,7 +95,7 @@ def build_blog(page, contact, S, author_img):
         body = (f'<section class="ph"><div class="wrap bl-wrap"><div class="sp-bc"><a href="/">Home</a> / <a href="/blog/">Blog</a> / {esc(p["title"])}</div>'
                 f'<span class="bl-cat">{esc(p["category"])}</span><h1 class="h2" style="margin-top:14px">{esc(p["title"])}</h1>'
                 f'<div class="bl-meta"><span>By <b>{esc(S["person_name"])}</b></span><span>Published <time datetime="{p["date"].isoformat()}">{fmt(p["date"])}</time>{upd}</span><span>{p["minutes"]} min read</span></div>'
-                f'{key}{toc}<article class="bl-body">{p["content"]}</article>{faq}{src}{au}{relh}</div></section>' + contact("Need this done <em>for your business?</em>"))
+                f'{cover}{key}{toc}<article class="bl-body">{p["content"]}</article>{faq}{src}{au}{relh}</div></section>' + contact("Need this done <em>for your business?</em>"))
         img = p["image"] or "/assets/og.jpg"
         if not img.startswith("http"): img = base + (img if img.startswith("/") else "/" + img)
         graph = [
