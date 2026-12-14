@@ -1,0 +1,275 @@
+{
+ "groups": [
+  {
+   "id": "gsc",
+   "label": "Google Search Console",
+   "heading": "Organic growth in <em>clicks, impressions and rankings</em>",
+   "lead": "Real Search Console, Google Search and analytics screenshots. Every slide shows the period and the numbers, so you can see exactly what changed.",
+   "slides": [
+    {
+     "image": "assets/results/gsc5.jpg",
+     "tag": "Search Console · 6 months",
+     "title": "Clicks up 3x, impressions up 5x, average position from 18.4 to 9.7",
+     "text": "Six months compared with the previous six months. On average the site moved from the lower half of page two to the top of page one, so visibility and clicks grew together.",
+     "chips": [
+      "Clicks 4.73K vs 1.57K",
+      "Impressions 376K vs 72.4K",
+      "Avg position 9.7 vs 18.4"
+     ],
+     "alt": "Google Search Console 6 month comparison: clicks 4.73K vs 1.57K, impressions 376K vs 72.4K, average position 9.7 vs 18.4"
+    },
+    {
+     "image": "assets/results/gsc1.jpg",
+     "tag": "Search Console · 3 months vs last year",
+     "title": "927 clicks vs 120 in the same period last year",
+     "text": "Three months compared with the same period last year. Impressions grew from 5.44K to 93.1K, which means the site now appears for far more searches and earns far more clicks.",
+     "chips": [
+      "Clicks 927 vs 120",
+      "Impressions 93.1K vs 5.44K",
+      "7.7x more clicks"
+     ],
+     "alt": "Google Search Console: 927 clicks and 93.1K impressions in the last 3 months vs 120 clicks and 5.44K impressions last year"
+    },
+    {
+     "image": "assets/results/gsc2.jpg",
+     "tag": "Gaming website · 3 months",
+     "title": "Gaming website: organic clicks nearly doubled in 3 months",
+     "text": "Three months compared with the previous three months. Clicks and impressions both grew, and the average position improved from 11.3 to 9.5.",
+     "chips": [
+      "Clicks 2.08K vs 1.08K",
+      "Impressions 53K vs 23.5K",
+      "Avg position 9.5 vs 11.3"
+     ],
+     "alt": "Gaming website Google Search Console: 2.08K clicks vs 1.08K, 53K impressions vs 23.5K, average position 9.5 vs 11.3"
+    },
+    {
+     "image": "assets/results/gsc4.jpg",
+     "tag": "Local roofing business · 6 months",
+     "title": "Local roofing business: average position from 25.8 to 17.6",
+     "text": "Six months compared with the previous six months for a local roofing website. Clicks grew by about 80 percent and impressions by about 70 percent.",
+     "chips": [
+      "Clicks 1.35K vs 740",
+      "Impressions 518K vs 307K",
+      "Avg position 17.6 vs 25.8"
+     ],
+     "alt": "Local roofing business Search Console 6 month comparison: clicks 1.35K vs 740, impressions 518K vs 307K, position 17.6 vs 25.8"
+    },
+    {
+     "image": "assets/results/gsc3.jpg",
+     "tag": "Roofing website · 6 months",
+     "title": "Roofing website: 1.02M impressions and 2.49K clicks in 6 months",
+     "text": "Steady organic growth for a roofing website, with a clear rise in the most recent weeks. The site earns over a million impressions in Google Search.",
+     "chips": [
+      "Clicks 2.49K",
+      "Impressions 1.02M",
+      "Avg position 11.8"
+     ],
+     "alt": "Roofing website Search Console 6 months: 2.49K clicks, 1.02M impressions, average position 11.8"
+    },
+    {
+     "image": "assets/results/roof.jpg",
+     "tag": "Case study · Roofing business",
+     "title": "Roofing business: clicks from 70 to 177 and impressions from 6.39K to 17.8K",
+     "text": "The goal was to rank higher, increase form submissions, recover traffic and get cited by AI Overview. The work combined local SEO, AEO, GEO, on-page, technical SEO and content.",
+     "chips": [
+      "Clicks 177 vs 70",
+      "Impressions 17.8K vs 6.39K",
+      "Avg position 28.3 vs 33.3"
+     ],
+     "alt": "Roofing business SEO case study Search Console: clicks 177 vs 70, impressions 17.8K vs 6.39K, average position 28.3 vs 33.3"
+    },
+    {
+     "image": "assets/results/docean.jpg",
+     "tag": "Household staffing business · 28 days",
+     "title": "Household staffing business: 223 Google clicks in 28 days, up 153%",
+     "text": "The Google Search performance card shows 135 extra clicks in 28 days. The home page drove 95 of them, and the brand search drove 62 more.",
+     "chips": [
+      "Clicks 223",
+      "+153% vs previous",
+      "Home page +95 clicks"
+     ],
+     "alt": "Household staffing business Google Search performance: 223 clicks in 28 days, up 153 percent"
+    },
+    {
+     "image": "assets/results/wix.jpg",
+     "tag": "Wix Analytics · 30 days",
+     "title": "Wix site: sessions up 168% and 117 form submissions in 30 days",
+     "text": "Wix Analytics for the last 30 days shows more visitors and more leads, not only more traffic. Blog post views grew by 2,580 percent.",
+     "chips": [
+      "Sessions 806 (+168%)",
+      "Unique visitors 541 (+136%)",
+      "Form submissions 117 (+19%)"
+     ],
+     "alt": "Wix Analytics last 30 days: 806 site sessions up 168 percent, 541 unique visitors, 117 form submissions"
+    }
+   ]
+  },
+  {
+   "id": "gbp",
+   "label": "Google Business Profile and local SEO",
+   "heading": "Calls, profile views and <em>Google Maps visibility</em>",
+   "lead": "Local SEO and Google Business Profile results: more calls, more profile views and top spots in the Google map pack.",
+   "slides": [
+    {
+     "image": "assets/results/gcall.jpg",
+     "tag": "Google Business Profile · Calls",
+     "title": "192 calls from Google Business Profile, up 74.5%",
+     "text": "May to September 2026 compared with the same months in 2025. Calls dipped in early summer, then climbed past 50 a month by September.",
+     "chips": [
+      "192 calls",
+      "+74.5% vs last year",
+      "May to Sep 2026"
+     ],
+     "alt": "Google Business Profile performance: 192 calls from May to September 2026, up 74.5 percent"
+    },
+    {
+     "image": "assets/results/gcmp.jpg",
+     "tag": "Google Business Profile · Compare",
+     "title": "Calls more than doubled between summer and early autumn",
+     "text": "June to July 2026 brought 54 calls, up 38.5 percent on last year. August to September 2026 brought 101 calls, up 124.4 percent on last year.",
+     "chips": [
+      "Jun to Jul: 54 (+38.5%)",
+      "Aug to Sep: 101 (+124.4%)"
+     ],
+     "alt": "Google Business Profile calls compare: 54 calls June to July 2026 and 101 calls August to September 2026, up 124.4 percent"
+    },
+    {
+     "image": "assets/results/gview.jpg",
+     "tag": "Google Business Profile · Discovery",
+     "title": "1,568 profile views, up 105%",
+     "text": "The profile was viewed 1,568 times in two months, double the same period a year earlier. Most people found it through Google Search on mobile, and Google Maps added more.",
+     "chips": [
+      "Search mobile 954 (61%)",
+      "Search desktop 459 (29%)",
+      "Maps 155 (10%)"
+     ],
+     "alt": "Google Business Profile discovery: 1,568 views up 105 percent, with platform and device breakdown"
+    },
+    {
+     "image": "assets/results/omaha.jpg",
+     "tag": "Google map pack · Omaha",
+     "title": "A roofing business holds the top map pack spot in Omaha",
+     "text": "For commercial flat roof repair service in Omaha, the roofing business ranks first in the local pack with a 4.8 rating from 666 reviews. It is also named in the AI Overview, with two of its pages shown as sources.",
+     "chips": [
+      "Map pack #1",
+      "4.8 rating, 666 reviews",
+      "Also in AI Overview"
+     ],
+     "alt": "Google local pack and AI Overview for commercial flat roof repair service in Omaha showing a roofing business first"
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "label": "ChatGPT",
+   "heading": "Recommended by <em>ChatGPT</em>",
+   "lead": "Buyers now ask ChatGPT for the best local provider. These screenshots show client brands named first or shown on the ChatGPT local map.",
+   "slides": [
+    {
+     "image": "assets/results/chat2.jpg",
+     "tag": "ChatGPT · Local recommendation",
+     "title": "ChatGPT lists a chimney service business first for chimney cleaning in Newnan, GA",
+     "text": "A simple search for chimney cleaning in Newnan returns a chimney service business as the first listed company, with a 4.9 rating and more than 250 reviews.",
+     "chips": [
+      "ChatGPT",
+      "Listed #1",
+      "Newnan, GA"
+     ],
+     "alt": "ChatGPT answer for chimney cleaning Newnan GA listing a chimney service business first with a 4.9 rating"
+    },
+    {
+     "image": "assets/results/ai1.jpg",
+     "tag": "ChatGPT · Trusted option",
+     "title": "ChatGPT recommends a chimney service business as the trusted chimney inspection option",
+     "text": "A buyer asks for a reputable company to inspect a chimney in Newnan, GA. ChatGPT places a chimney service business at the top as the trusted option.",
+     "chips": [
+      "ChatGPT",
+      "Local recommendation",
+      "Newnan, GA"
+     ],
+     "alt": "ChatGPT recommending a chimney service business first for chimney inspection in Newnan GA"
+    },
+    {
+     "image": "assets/results/ai2.jpg",
+     "tag": "ChatGPT · Local map",
+     "title": "A chimney service business on the ChatGPT local map",
+     "text": "For chimney cleaning prices in Newnan, ChatGPT shows the business on its map with a 4.9 rating and an open now status.",
+     "chips": [
+      "ChatGPT map",
+      "4.9 rating",
+      "Newnan, GA"
+     ],
+     "alt": "ChatGPT local map listing a chimney service business with a 4.9 rating for chimney cleaning prices in Newnan GA"
+    },
+    {
+     "image": "assets/results/ai3.jpg",
+     "tag": "ChatGPT · Local map",
+     "title": "A commercial roofing company in ChatGPT local results",
+     "text": "For commercial roofing in Albuquerque, ChatGPT includes a commercial roofing company with a 4.9 rating in its local results.",
+     "chips": [
+      "ChatGPT map",
+      "4.9 rating",
+      "Albuquerque, NM"
+     ],
+     "alt": "ChatGPT local results showing a commercial roofing company for commercial roofing in Albuquerque"
+    }
+   ]
+  },
+  {
+   "id": "aio",
+   "label": "Google AI Overviews and AI Mode",
+   "heading": "Cited in <em>Google AI Overviews and AI Mode</em>",
+   "lead": "Client articles shown as sources next to Google AI Overviews and inside Google AI Mode. This is where answer engine optimization pays off.",
+   "slides": [
+    {
+     "image": "assets/results/ai4.jpg",
+     "tag": "Google AI Overview",
+     "title": "Cited in the AI Overview for chimney sweep cost",
+     "text": "A chimney service business appears as a source next to the AI Overview for how much a chimney sweep costs, beside well known sites.",
+     "chips": [
+      "AI Overview",
+      "Source citation",
+      "Chimney sweep cost"
+     ],
+     "alt": "Google AI Overview for how much does a chimney sweep cost citing a chimney service business article"
+    },
+    {
+     "image": "assets/results/ai5.jpg",
+     "tag": "Google AI Overview",
+     "title": "Cited in the AI Overview for gas fireplace installation cost",
+     "text": "The business's cost guide is shown as a source for the gas fireplace installation cost AI Overview.",
+     "chips": [
+      "AI Overview",
+      "Source citation",
+      "Gas fireplace cost"
+     ],
+     "alt": "Google AI Overview for gas fireplace installation cost citing a chimney service business guide"
+    },
+    {
+     "image": "assets/results/clean.jpg",
+     "tag": "Google AI Overview",
+     "title": "Cited in the AI Overview for how much it costs to clean a chimney",
+     "text": "The article How Much Does Chimney Cleaning Cost is cited as a source in the AI Overview for a high interest cost query.",
+     "chips": [
+      "AI Overview",
+      "Source citation",
+      "Chimney cleaning cost"
+     ],
+     "alt": "Google AI Overview for how much to clean a chimney citing a chimney service business article"
+    },
+    {
+     "image": "assets/results/aimode.jpg",
+     "tag": "Google AI Mode",
+     "title": "Cited inside Google AI Mode for a roof leak question",
+     "text": "For roof leaking after heavy rain in Newnan, a chimney service business is cited in the AI Mode answer, and its complete guide is the first source listed.",
+     "chips": [
+      "AI Mode",
+      "Source citation",
+      "Newnan, GA"
+     ],
+     "alt": "Google AI Mode answer for roof leaking after heavy rain in Newnan GA citing a chimney service business"
+    }
+   ]
+  }
+ ]
+}

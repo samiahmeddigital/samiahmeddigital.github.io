@@ -1,0 +1,197 @@
+# Post-processing: canonical, Open Graph, schema graph, clean URLs, external images/CSS, forms, robots, sitemap, llms.txt, feed.
+import os, re, json, base64, hashlib, shutil, html, datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+TITLES = {
+ "faq.html": ("SEO, AEO and GEO FAQs: Pricing, Timelines and Results | Sami Ahmed",
+              "Straight answers about SEO, AEO and GEO services, how long results take, pricing, and how I work with clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh."),
+ "quote.html": ("Request a Quote or Free SEO Audit | Sami Ahmed",
+                "Tell me about your business and get a custom SEO, AEO and GEO plan with clear pricing. A free audit is available, and I reply within one working day."),
+}
+BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-User", "Claude-SearchBot", "Google-Extended", "Applebot-Extended", "CCBot", "Bingbot", "Googlebot"]
+
+def url_of(path, base):
+    if path == "index.html": return base + "/"
+    if path.endswith("/index.html"): return base + "/" + path[:-len("index.html")]
+    return base + "/" + path[:-5]
+
+def finalize(pages, S, posts, css, out_dir):
+    base = S["site_url"].rstrip("/")
+    date = os.environ.get("SITE_DATE") or S["last_updated"]
+    os.makedirs(out_dir, exist_ok=True)
+    adir = os.path.join(out_dir, "assets"); shutil.copytree(os.path.join(ROOT, "assets"), adir, dirs_exist_ok=True)
+    imgdir = os.path.join(adir, "img"); os.makedirs(imgdir, exist_ok=True)
+    seen = {}
+
+    def extract(m):
+        mime, b64 = m.group(1), m.group(2)
+        if len(b64) < 400: return m.group(0)
+        ext = {"jpeg": "jpg", "jpg": "jpg", "png": "png", "webp": "webp", "gif": "gif", "svg+xml": "svg"}.get(mime, "bin")
+        h = hashlib.md5(b64.encode()).hexdigest()[:10]
+        name = f"{h}.{ext}"
+        if name not in seen:
+            open(os.path.join(imgdir, name), "wb").write(base64.b64decode(b64)); seen[name] = 1
+        return f"/assets/img/{name}"
+
+    # site.css (generated styles + optional custom.css)
+    custom = ""
+    cp = os.path.join(ROOT, "assets", "custom.css")
+    if os.path.exists(cp): custom = open(cp, encoding="utf8").read()
+    csstext = re.sub(r"data:image/([a-z+]+);base64,([A-Za-z0-9+/=]+)", extract, css) + "\n/* custom.css */\n" + custom
+    open(os.path.join(adir, "site.css"), "w", encoding="utf8").write(csstext)
+    ver = hashlib.md5(csstext.encode()).hexdigest()[:8]
+
+    # hero photo as a stable file for schema/author
+    first = pages["index.html"]
+    m = re.search(r'<img src="data:image/jpeg;base64,([A-Za-z0-9+/=]+)"[^>]*alt="Sami Ahmed', first)
+    portrait = "/assets/og.jpg"
+
+    # original global schema (to reuse founder details)
+    m0 = re.search(r'<script type="application/ld\+json">(.*?)</script>', first, re.S)
+    old = json.loads(m0.group(1)) if m0 else {}
+    founder = old.get("founder", {})
+    sameas = [S["linkedin"], S["youtube"], S["linktree"]]
+    person = {"@type": "Person", "@id": base + "/#person", "name": S["person_name"], "url": base + "/about", "image": base + portrait,
+              "jobTitle": founder.get("jobTitle", "SEO Strategist & Business Growth Consultant"), "email": S["email"], "knowsAbout": founder.get("knowsAbout", []),
+              "knowsLanguage": founder.get("knowsLanguage", ["English", "Bengali"]), "sameAs": sameas, "worksFor": {"@id": base + "/#business"}}
+    business = {"@type": "ProfessionalService", "@id": base + "/#business", "name": S["business_name"], "url": base + "/", "image": base + portrait,
+                "logo": base + "/assets/logo.png", "description": old.get("description", ""), "areaServed": old.get("areaServed", []), "serviceType": old.get("serviceType", []),
+                "founder": {"@id": base + "/#person"}, "email": S["email"], "telephone": old.get("telephone", ""), "sameAs": sameas}
+    website = {"@type": "WebSite", "@id": base + "/#website", "url": base + "/", "name": S["person_name"], "alternateName": S["business_name"], "publisher": {"@id": base + "/#business"}, "inLanguage": "en"}
+    PT = {"about.html": "AboutPage", "quote.html": "ContactPage", "results.html": "CollectionPage", "faq.html": "FAQPage-skip"}
+
+    sitemap = []
+    out = {}
+    for path, h in pages.items():
+        is404 = path == "404.html"
+        url = url_of(path, base)
+        # links -> clean root-absolute
+        def lk(m):
+            q, v = m.group(1), m.group(2)
+            if v == "index.html": return f'href={q}/{q}'
+            mm = re.match(r"^([a-z0-9-]+)\.html(#.*)?$", v)
+            if mm:
+                tgt = "/blog/" if mm.group(1) == "blog" else "/" + mm.group(1)
+                return f"href={q}{tgt}{mm.group(2) or ''}{q}"
+            return m.group(0)
+        h = re.sub(r"href=([\"'])([^\"']+)\1", lk, h)
+        h = re.sub(r'(src|href)="assets/', r'\1="/assets/', h)
+        h = re.sub(r"data:image/([a-z+]+);base64,([A-Za-z0-9+/=]+)", extract, h)
+        # remove old portfolio links
+        h = re.sub(r"<a[^>]*lovable\.app[^>]*>.*?</a>", "", h, flags=re.S)
+        # title/desc
+        t = re.search(r"<title>(.*?)</title>", h, re.S).group(1)
+        d = re.search(r'<meta name="description" content="(.*?)">', h, re.S).group(1)
+        if path in TITLES:
+            nt, nd = TITLES[path]
+            h = h.replace(f"<title>{t}</title>", f"<title>{html.escape(nt)}</title>").replace(f'<meta name="description" content="{d}">', f'<meta name="description" content="{html.escape(nd)}">')
+            t, d = html.escape(nt), html.escape(nd)
+        # H1 fix
+        if "<h1" not in h:
+            i = h.find('<h2 class="h2"')
+            if i != -1:
+                j = h.find("</h2>", i)
+                h = h[:i] + "<h1" + h[i + 3:j] + "</h1>" + h[j + 5:]
+        # style -> link
+        h = re.sub(r"<style>.*?</style>", f'<link rel="stylesheet" href="/assets/site.css?v={ver}">', h, count=1, flags=re.S)
+        # schema graph
+        graph = [website, business, person]
+        wp = {"@type": PT.get(path, "WebPage"), "@id": url + "#webpage", "url": url, "name": html.unescape(re.sub(r"<[^>]+>", "", t)), "description": html.unescape(d),
+              "isPartOf": {"@id": base + "/#website"}, "about": {"@id": base + "/#business"}, "inLanguage": "en", "dateModified": date,
+              "primaryImageOfPage": {"@type": "ImageObject", "url": base + "/assets/og.jpg"}}
+        if wp["@type"] == "FAQPage-skip": wp["@type"] = "WebPage"
+        if not path.startswith("blog/") or path == "blog/index.html":
+            graph.append(wp)
+        gl = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False) + "</script>"
+        h = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: gl, h, count=1, flags=re.S)
+        # head extras
+        og_type = "article" if (path.startswith("blog/") and path != "blog/index.html") else "website"
+        tt = html.unescape(re.sub(r"<[^>]+>", "", t)); dd = html.unescape(d)
+        extra = ""
+        if is404: extra += '<meta name="robots" content="noindex,follow">'
+        else:
+            extra += f'<link rel="canonical" href="{url}"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
+        extra += (f'<meta name="author" content="{html.escape(S["person_name"])}"><meta name="theme-color" content="#023125">'
+                  f'<meta property="og:type" content="{og_type}"><meta property="og:site_name" content="{html.escape(S["person_name"])}"><meta property="og:locale" content="en_US">'
+                  f'<meta property="og:title" content="{html.escape(tt)}"><meta property="og:description" content="{html.escape(dd)}"><meta property="og:url" content="{url}">'
+                  f'<meta property="og:image" content="{base}/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Sami Ahmed, SEO, AEO and GEO specialist">'
+                  f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{html.escape(tt)}"><meta name="twitter:description" content="{html.escape(dd)}"><meta name="twitter:image" content="{base}/assets/og.jpg">'
+                  f'<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Sami Ahmed blog" href="{base}/feed.xml">')
+        if S.get("google_site_verification"):
+            extra += f'<meta name="google-site-verification" content="{html.escape(S["google_site_verification"])}">'
+        h = h.replace("</title>", "</title>" + extra, 1)
+        # footer
+        h = h.replace("SEO Strategist &amp; Business Growth Consultant. Serving clients worldwide.",
+                      "Sami Ahmed is an SEO strategist and AEO, GEO consultant who helps businesses in the USA, UK, UAE, Australia, Netherlands and Bangladesh rank on Google, Maps and AI search.")
+        h = h.replace('<div class="cp">', f'<div class="cp">Last updated: <time datetime="{date}">{date}</time> · ', 1)
+        # lazy images below the hero
+        k = h.find("</header>")
+        head, tail = (h[:k], h[k:]) if k != -1 else ("", h)
+        def lz(m):
+            tag = m.group(0)
+            if "loading=" in tag: return tag
+            return tag[:-1] + ' loading="lazy" decoding="async">'
+        tail = re.sub(r"<img\b[^>]*>", lz, tail)
+        head = re.sub(r"<img\b(?![^>]*fetchpriority)([^>]*)>", lambda m: m.group(0)[:-1] + ' fetchpriority="high">' if "hero" in head[:head.find(m.group(0))][-3000:] or True else m.group(0), head, count=0) if head else head
+        h = head + tail
+        # forms
+        key = S.get("web3forms_key", "")
+        if path == "quote.html": h = patch_quote(h, key, S)
+        h = patch_offer(h, key, S)
+        out[path] = h
+        if not is404:
+            sitemap.append((url, date if not path.startswith("blog/") or path == "blog/index.html" else next((p["updated"].isoformat() for p in posts if f'blog/{p["slug"]}/' in path), date)))
+    for path, h in out.items():
+        fp = os.path.join(out_dir, path)
+        os.makedirs(os.path.dirname(fp), exist_ok=True)
+        open(fp, "w", encoding="utf8").write(h)
+    # sitemap
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc><lastmod>{l}</lastmod></url>\n" for u, l in sorted(sitemap)) + "</urlset>\n"
+    open(os.path.join(out_dir, "sitemap.xml"), "w").write(sm)
+    rb = "User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in BOTS) + f"Sitemap: {base}/sitemap.xml\n"
+    open(os.path.join(out_dir, "robots.txt"), "w").write(rb)
+    # llms.txt
+    svc = [(p, re.search(r"<title>(.*?)</title>", out[p]).group(1).split(" | ")[0]) for p in out if re.match(r"^[a-z0-9-]+\.html$", p) and p not in ("index.html", "about.html", "faq.html", "quote.html", "results.html", "services.html", "404.html", "blog.html")]
+    ll = (f"# {S['person_name']}\n\n> {S['person_name']} is an SEO strategist and AEO and GEO consultant. He helps local, service and ecommerce businesses rank on Google, Google Maps and AI search tools such as ChatGPT, Gemini and Perplexity. Clients are mainly in the USA, UK, UAE, Australia, the Netherlands and Bangladesh.\n\n"
+          f"## Main pages\n- [About]({base}/about): background, experience and approach\n- [Services]({base}/services): all SEO, AEO, GEO and website design services\n- [Results]({base}/results): Google Search Console, Google Business Profile and AI search results\n- [FAQ]({base}/faq): pricing, timelines and process\n- [Blog]({base}/blog/): guides on SEO, AEO and GEO\n- [Contact]({base}/quote): request a quote\n\n"
+          "## Services\n" + "".join(f"- [{n}]({base}/{p[:-5]})\n" for p, n in sorted(svc)) +
+          ("\n## Articles\n" + "".join(f"- [{p['title']}]({base}/blog/{p['slug']}/): {p['desc']}\n" for p in posts) if posts else "") +
+          f"\n## Contact\n- Email: {S['email']}\n- LinkedIn: {S['linkedin']}\n- YouTube: {S['youtube']}\n")
+    open(os.path.join(out_dir, "llms.txt"), "w", encoding="utf8").write(ll)
+    # feed
+    items = "".join(f"<item><title>{html.escape(p['title'])}</title><link>{base}/blog/{p['slug']}/</link><guid>{base}/blog/{p['slug']}/</guid><pubDate>{p['date'].strftime('%a, %d %b %Y')} 00:00:00 +0000</pubDate><description>{html.escape(p['desc'])}</description></item>" for p in posts)
+    open(os.path.join(out_dir, "feed.xml"), "w", encoding="utf8").write(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{html.escape(S["person_name"])} | SEO, AEO and GEO</title><link>{base}/blog/</link><description>Guides on SEO, AEO and GEO.</description>{items}</channel></rss>')
+    open(os.path.join(out_dir, ".nojekyll"), "w").write("")
+    cn = S.get("custom_domain", "")
+    if cn: open(os.path.join(out_dir, "CNAME"), "w").write(cn + "\n")
+    return len(out)
+
+def patch_quote(h, key, S):
+    h = h.replace('<label>Your country<input id="c"', '<label>Your email<input id="em" type="email" required placeholder="you@email.com"></label><label>Your country<input id="c"', 1)
+    h = h.replace('>Send on WhatsApp <', '>Send message <', 1) if 'Send on WhatsApp <' in h else h
+    h = re.sub(r"<script>document\.getElementById\('qf'\).*?</script>", lambda m: QJS.replace("__KEY__", key).replace("__WA__", S["whatsapp"]), h, count=1, flags=re.S)
+    h = h.replace("This opens WhatsApp with your message ready to send.", "I reply within one working day. You can also use WhatsApp below.")
+    h = h.replace("</form>", '<input type="checkbox" id="bc" style="display:none" tabindex="-1" autocomplete="off"><p id="qs" role="status" style="margin-top:10px;font-weight:600"></p><button type="button" class="btn ol" id="qwa" style="justify-content:center;margin-top:10px">Or send on WhatsApp</button></form>', 1)
+    return h
+
+QJS = """<script>(function(){var f=document.getElementById('qf'),K='__KEY__',st=document.getElementById('qs');
+function g(i){var e=document.getElementById(i);return e?e.value.trim():''}
+function msg(){return "Hi Sami, I would like a quote.\\nName: "+g('n')+"\\nEmail: "+g('em')+"\\nWebsite: "+g('w')+"\\nServices: "+[].slice.call(document.querySelectorAll('#qpicks .pick.on')).map(function(x){return x.getAttribute('data-v')}).join(', ')+"\\nCountry: "+g('c')+"\\nGoals: "+g('m')}
+function wa(){window.open("https://wa.me/__WA__?text="+encodeURIComponent(msg()),'_blank','noopener')}
+document.getElementById('qwa').addEventListener('click',wa);
+f.addEventListener('submit',function(e){e.preventDefault();if(document.getElementById('bc').checked)return;
+if(!K){wa();return}
+st.textContent='Sending...';
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:K,subject:'New quote request from '+g('n'),from_name:g('n'),name:g('n'),email:g('em'),message:msg(),botcheck:''})})
+.then(function(r){return r.json()}).then(function(j){if(j.success){st.style.color='#2e7d32';st.textContent='Thank you. Your message was sent and I will reply within one working day.';f.reset()}else{throw 0}})
+.catch(function(){st.style.color='#b3261e';st.textContent='Could not send. Please use the WhatsApp button or email me directly.'})});})();</script>"""
+
+def patch_offer(h, key, S):
+    if not key: return h
+    add = ("d.getElementById('ofm').addEventListener('click',function(e){var t=data();if(!t)return;e.stopImmediatePropagation();"
+           "var r=d.getElementById('ofr2');r.style.color='#023125';r.textContent='Sending...';"
+           "fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'" + key + "',subject:'Free audit offer request',message:t,botcheck:''})})"
+           ".then(function(x){return x.json()}).then(function(j){if(!j.success)throw 0;r.style.color='#2e7d32';r.textContent='Thank you! I will reply within one working day.';setTimeout(hide,2500)})"
+           ".catch(function(){r.style.color='#b3261e';r.textContent='Could not send. Please use the WhatsApp button.'})},true);\n")
+    return h.replace("d.getElementById('ofm').addEventListener('click'", add + "d.getElementById('ofm').addEventListener('click'", 1)

@@ -1,0 +1,2005 @@
+{
+ "markets": "USA, UK, UAE, Australia, Netherlands and Bangladesh",
+ "groups": [
+  {
+   "name": "AI Search",
+   "slugs": [
+    "answer-engine-optimization",
+    "generative-engine-optimization",
+    "aeo-geo-audit",
+    "semantic-seo-services"
+   ]
+  },
+  {
+   "name": "Local & Ecommerce SEO",
+   "slugs": [
+    "local-seo-services",
+    "google-business-profile-optimization",
+    "ecommerce-seo-services",
+    "shopify-seo-services"
+   ]
+  },
+  {
+   "name": "Core SEO",
+   "slugs": [
+    "seo-consulting",
+    "technical-seo-services",
+    "on-page-seo-services",
+    "seo-audit-services",
+    "keyword-research-services",
+    "seo-content-writing-services"
+   ]
+  },
+  {
+   "name": "Website Design",
+   "slugs": [
+    "website-design-services",
+    "wordpress-website-design",
+    "shopify-website-design",
+    "wix-website-design",
+    "laravel-website-development"
+   ]
+  }
+ ],
+ "home_map": [
+  "answer-engine-optimization",
+  "local-seo-services",
+  "ecommerce-seo-services",
+  "technical-seo-services",
+  "seo-content-writing-services",
+  "seo-audit-services",
+  "website-design-services"
+ ],
+ "kw_map": {
+  "Best SEO Expert for Hire": "seo-consulting",
+  "Best SEO Consultant": "seo-consulting",
+  "Best Data Driven SEO Expert": "seo-audit-services",
+  "Best Data Driven Digital Marketer": "seo-content-writing-services",
+  "Best AEO Expert": "answer-engine-optimization",
+  "Best SEO Service": "services",
+  "Best Business Developer": "about",
+  "SEO Expert in the USA, UK, UAE, Australia, Netherlands and Bangladesh": "local-seo-services"
+ },
+ "services": [
+  {
+   "slug": "answer-engine-optimization",
+   "name": "AEO Services",
+   "kw": "answer engine optimization",
+   "title": "Answer Engine Optimization (AEO) Services | AEO Expert Sami Ahmed",
+   "desc": "AEO expert for hire. Get your answers shown in Google AI Overviews, featured snippets, voice search and ChatGPT with clear, structured, trusted content.",
+   "h1a": "Answer Engine Optimization",
+   "h1b": "(AEO) services",
+   "lead": "People now ask a question and get one direct answer. I help your business become that answer in Google AI Overviews, featured snippets, voice search and AI assistants.",
+   "intro": [
+    "Answer engines pick short, clear and trusted answers. They do not show ten blue links. If your page explains a topic in plain words, backs it with proof and uses clean structure, it is far more likely to be quoted.",
+    "As an AEO expert, I rebuild your key pages so each one answers real customer questions first, then goes deeper. I add the schema, the entities and the internal links that help search engines and AI tools understand who you are and what you do."
+   ],
+   "inc": [
+    [
+     "Question research",
+     "I find the exact questions your buyers ask on Google, People Also Ask and AI tools."
+    ],
+    [
+     "Answer-first rewrites",
+     "Each page opens with a direct answer of 40 to 60 words, then supports it with detail."
+    ],
+    [
+     "FAQ and HowTo content",
+     "Short Q and A blocks written for featured snippets and voice search."
+    ],
+    [
+     "Schema markup",
+     "FAQ, Organization, Service, Article and Breadcrumb schema added and tested."
+    ],
+    [
+     "Entity and brand signals",
+     "Consistent name, profile links and facts so engines trust who you are."
+    ],
+    [
+     "Tracking",
+     "I check snippets, AI Overview mentions and AI assistant answers for your key topics."
+    ]
+   ],
+   "proc": [
+    [
+     "Audit your answers",
+     "I check which questions you already answer and which you miss."
+    ],
+    [
+     "Map questions to pages",
+     "Every question gets a home page, so nothing competes with itself."
+    ],
+    [
+     "Rewrite and structure",
+     "Clear headings, short answers, tables and lists that engines can lift."
+    ],
+    [
+     "Add schema",
+     "Structured data is added and validated."
+    ],
+    [
+     "Monitor and improve",
+     "I review results and expand the topics that start to win."
+    ]
+   ],
+   "who": [
+    "Service businesses that want to be the answer for local questions",
+    "Ecommerce brands with product and buying guide pages",
+    "SaaS and B2B teams with how-to content",
+    "Clinics, law firms and agencies with expert content",
+    "Blogs and publishers that want snippet wins",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What is answer engine optimization?",
+     "AEO is the work of shaping your content so search engines and AI tools can pull a short, correct answer from it. It focuses on clear answers, structure, schema and trust."
+    ],
+    [
+     "How is AEO different from SEO?",
+     "SEO helps your pages rank. AEO helps your page become the single answer shown at the top of Google, in voice search or in an AI reply. Good AEO sits on top of good SEO."
+    ],
+    [
+     "Can you guarantee a spot in AI Overviews?",
+     "No one can promise that. I can make your pages much easier to quote and track the results, then improve what works."
+    ],
+    [
+     "How long does AEO take?",
+     "Quick wins on existing pages can show in a few weeks. Bigger topic wins usually take two to four months."
+    ],
+    [
+     "Do you work with businesses outside Bangladesh?",
+     "Yes. I work with clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh."
+    ]
+   ],
+   "rel": [
+    "generative-engine-optimization",
+    "aeo-geo-audit",
+    "semantic-seo-services"
+   ],
+   "short": "Be the direct answer in AI Overviews, snippets and voice search.",
+   "defn": "Answer engine optimization (AEO) is the practice of structuring your content so search engines and AI assistants can pull it out as a direct answer, for example in featured snippets, voice search and AI Overviews."
+  },
+  {
+   "slug": "generative-engine-optimization",
+   "name": "GEO Services",
+   "kw": "generative engine optimization",
+   "title": "Generative Engine Optimization (GEO) Services | AI Search SEO | Sami Ahmed",
+   "desc": "GEO services to get your brand mentioned and cited by ChatGPT, Gemini, Perplexity and Google AI Overviews. Practical generative engine optimization by an AEO expert.",
+   "h1a": "Generative Engine Optimization",
+   "h1b": "(GEO) services",
+   "lead": "ChatGPT, Gemini and Perplexity now recommend brands in their answers. I help your business get mentioned, cited and trusted by these AI tools.",
+   "intro": [
+    "Generative engines write an answer from many sources. They favor brands that are clear, consistent, well cited and easy to verify. Ranking alone is no longer enough.",
+    "My GEO work combines strong SEO, topical depth, brand mentions and clean structure. The goal is simple: when someone asks an AI for the best provider in your field, your name is part of the answer."
+   ],
+   "inc": [
+    [
+     "AI visibility check",
+     "I test your brand across ChatGPT, Gemini, Perplexity and AI Overviews."
+    ],
+    [
+     "Citation-ready content",
+     "Pages with clear facts, sources, definitions and short quotable passages."
+    ],
+    [
+     "Topical authority",
+     "Cluster content that proves you cover a subject fully."
+    ],
+    [
+     "Brand and entity building",
+     "Consistent profiles, mentions and about pages that AI tools can verify."
+    ],
+    [
+     "Technical access",
+     "Crawl access, clean HTML, schema and llms.txt where useful."
+    ],
+    [
+     "Prompt tracking",
+     "A list of buyer prompts I re-check so we can see progress."
+    ]
+   ],
+   "proc": [
+    [
+     "Baseline test",
+     "I run your key buyer prompts and record who is named today."
+    ],
+    [
+     "Find the gaps",
+     "I compare your pages and mentions with the brands that win."
+    ],
+    [
+     "Fix and publish",
+     "Content, schema and entity updates are shipped in order of impact."
+    ],
+    [
+     "Earn mentions",
+     "I improve the places AI tools learn from: your site, profiles and trusted sources."
+    ],
+    [
+     "Re-test and report",
+     "Prompts are checked again and the plan is updated."
+    ]
+   ],
+   "who": [
+    "Service brands that want AI tools to recommend them",
+    "Local businesses that want to appear in AI answers",
+    "SaaS and B2B companies with a clear niche",
+    "Agencies and consultants building authority",
+    "Ecommerce stores with buying guides",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What is generative engine optimization?",
+     "GEO is the practice of making your brand easy for AI tools like ChatGPT, Gemini and Perplexity to find, trust and mention in their answers."
+    ],
+    [
+     "Is GEO different from AEO?",
+     "They overlap. AEO targets direct answers in search features. GEO targets how generative AI tools describe and recommend brands. I treat them as one plan."
+    ],
+    [
+     "Does GEO replace SEO?",
+     "No. Strong SEO is the base. AI tools often draw from pages that already rank and are well linked."
+    ],
+    [
+     "Can you promise ChatGPT will mention my brand?",
+     "No. AI answers change. I can improve the signals that raise your chances and show you how you are tracking."
+    ],
+    [
+     "Which countries do you serve?",
+     "I work with clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh, and online worldwide."
+    ]
+   ],
+   "rel": [
+    "answer-engine-optimization",
+    "aeo-geo-audit",
+    "seo-consulting"
+   ],
+   "short": "Get mentioned and cited by ChatGPT, Gemini and Perplexity.",
+   "defn": "Generative engine optimization (GEO) is the work of making your brand and content easy for AI tools such as ChatGPT, Gemini and Perplexity to understand, trust and mention in the answers they write."
+  },
+  {
+   "slug": "aeo-geo-audit",
+   "name": "AEO & GEO Audit",
+   "kw": "AEO audit",
+   "title": "AEO & GEO Audit | AI Search Visibility Audit | Sami Ahmed",
+   "desc": "Get an AEO and GEO audit that shows how your site performs in Google, Maps, AI Overviews and ChatGPT, with a clear priority list of fixes.",
+   "h1a": "AEO & GEO",
+   "h1b": "audit",
+   "lead": "Find out how visible you really are in Google, Maps and AI search, and get a short list of the fixes that matter most.",
+   "intro": [
+    "An AEO and GEO audit looks at your site the way answer engines and AI tools see it. It shows what they can read, what they trust and what they skip.",
+    "You get a plain English report, not a data dump. Every finding comes with the reason it matters and the exact fix, ordered by impact."
+   ],
+   "inc": [
+    [
+     "AI mention test",
+     "Your brand is tested on key prompts in ChatGPT, Gemini and Perplexity."
+    ],
+    [
+     "AI Overview and snippet review",
+     "Where you appear now and where competitors do."
+    ],
+    [
+     "Content answer check",
+     "Which pages answer questions well and which do not."
+    ],
+    [
+     "Schema and entity review",
+     "Missing or broken structured data and weak brand signals."
+    ],
+    [
+     "Technical access check",
+     "Crawlability, indexing, speed and AI crawler access."
+    ],
+    [
+     "Priority fix plan",
+     "A ranked list you or your developer can act on right away."
+    ]
+   ],
+   "proc": [
+    [
+     "Intake",
+     "You share your site, your main services and your target markets."
+    ],
+    [
+     "Test and crawl",
+     "I run prompts, check search features and crawl the site."
+    ],
+    [
+     "Analyze",
+     "I compare you with the brands that win your topics."
+    ],
+    [
+     "Report",
+     "You receive a clear report with a ranked fix list."
+    ],
+    [
+     "Walkthrough",
+     "We review the plan together on a call or WhatsApp."
+    ]
+   ],
+   "who": [
+    "Owners who are unsure if AI tools know their brand",
+    "Teams planning an AEO or GEO project",
+    "Sites that rank well but get fewer clicks",
+    "Agencies that want a second opinion",
+    "Local businesses that want Maps and AI visibility",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What is in an AEO and GEO audit?",
+     "It covers AI answer tests, search feature coverage, content answers, schema, entity signals and technical access, then a ranked fix plan."
+    ],
+    [
+     "Is there a free option?",
+     "I offer a free first look for new visitors. Use the offer form on the home page or message me on WhatsApp."
+    ],
+    [
+     "How long does it take?",
+     "Most audits are ready within a few working days, depending on site size."
+    ],
+    [
+     "Do I need to hire you to use the report?",
+     "No. The report is written so your own team can act on it."
+    ],
+    [
+     "Can you also fix the issues?",
+     "Yes. I can implement the plan as a project or monthly service."
+    ]
+   ],
+   "rel": [
+    "answer-engine-optimization",
+    "generative-engine-optimization",
+    "seo-audit-services"
+   ],
+   "short": "See how you show up in Google, Maps and AI search.",
+   "defn": "An AEO and GEO audit checks how clearly your site answers questions, how well AI crawlers can read it and where your brand is or is not being mentioned, then lists the fixes in priority order."
+  },
+  {
+   "slug": "semantic-seo-services",
+   "name": "Semantic SEO",
+   "kw": "semantic SEO",
+   "title": "Semantic SEO Services | Topical Authority & Entity SEO | Sami Ahmed",
+   "desc": "Semantic SEO services that build topical authority with entities, topic clusters and internal links so Google and AI tools understand your expertise.",
+   "h1a": "Semantic SEO",
+   "h1b": "services",
+   "lead": "Win by covering a topic completely. I build topic maps, entities and internal links that prove your expertise to Google and AI tools.",
+   "intro": [
+    "Semantic SEO is about meaning, not just keywords. Search engines look at the topic, the related ideas and how your pages connect. When you cover a subject fully, you earn trust and stable rankings.",
+    "I plan your site as a set of connected topics. Each page has a clear job, and each link tells engines how the ideas relate."
+   ],
+   "inc": [
+    [
+     "Topical map",
+     "A full map of the topics, subtopics and questions in your niche."
+    ],
+    [
+     "Entity research",
+     "Key people, places, products and ideas to mention and define."
+    ],
+    [
+     "Content briefs",
+     "Clear briefs so every page covers the right angle."
+    ],
+    [
+     "Internal linking plan",
+     "Contextual links between pillar and supporting pages."
+    ],
+    [
+     "Content gap analysis",
+     "Topics your competitors cover that you do not."
+    ],
+    [
+     "Cannibalization fixes",
+     "Merge or reassign pages that fight for the same query."
+    ]
+   ],
+   "proc": [
+    [
+     "Research the niche",
+     "I study your market, competitors and search results."
+    ],
+    [
+     "Build the map",
+     "Topics are grouped into clusters with a clear pillar page."
+    ],
+    [
+     "Brief and write",
+     "Each page gets a brief, then content in a simple, readable style."
+    ],
+    [
+     "Link and publish",
+     "Pages are linked in a logical structure."
+    ],
+    [
+     "Review",
+     "I track growth by topic, not only by keyword."
+    ]
+   ],
+   "who": [
+    "New sites that need a smart structure",
+    "Blogs with many pages and low traffic",
+    "Service sites with thin pages",
+    "Ecommerce sites with weak category content",
+    "Teams that want long term authority",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What is semantic SEO?",
+     "It is an approach that optimizes for topics and meaning, using entities, related terms and strong internal links, instead of repeating one keyword."
+    ],
+    [
+     "How is it different from normal keyword SEO?",
+     "Keyword SEO targets one phrase per page. Semantic SEO builds a connected set of pages that fully cover a subject."
+    ],
+    [
+     "Does it help with AI search?",
+     "Yes. Clear entities and topic depth help AI tools understand and cite your brand."
+    ],
+    [
+     "How many pages do I need?",
+     "It depends on your niche. I size the map to your goals and budget."
+    ],
+    [
+     "Can you work on my existing content?",
+     "Yes. I often start by fixing and connecting the pages you already have."
+    ]
+   ],
+   "rel": [
+    "seo-content-writing-services",
+    "keyword-research-services",
+    "generative-engine-optimization"
+   ],
+   "short": "Build topical authority with entities and connected content.",
+   "defn": "Semantic SEO organizes your content around topics, entities and the relationships between them, so search engines understand what your site is about and not only which keywords it uses."
+  },
+  {
+   "slug": "local-seo-services",
+   "name": "Local SEO",
+   "kw": "local SEO services",
+   "title": "Local SEO Services | Google Maps & Map Pack Ranking | Sami Ahmed",
+   "desc": "Local SEO services for small businesses. Rank in Google Maps and the local pack with Google Business Profile, citations, reviews and local content.",
+   "h1a": "Local SEO",
+   "h1b": "services",
+   "lead": "Get found by nearby customers in Google Maps and local search. I help local businesses win the map pack and turn searches into calls and visits.",
+   "intro": [
+    "Most local buyers search on their phone and pick from the first few results. If you are not in the map pack, you are easy to miss.",
+    "My local SEO services connect your Google Business Profile, website, reviews and local listings into one clear signal. The result is stronger visibility for the places and services you want to win."
+   ],
+   "inc": [
+    [
+     "Google Business Profile setup",
+     "Categories, services, photos, posts and Q and A set up the right way."
+    ],
+    [
+     "Local keyword mapping",
+     "Service and city terms matched to the right pages."
+    ],
+    [
+     "Location and service pages",
+     "Useful pages for each area you serve, written for people first."
+    ],
+    [
+     "Citations and listings",
+     "Accurate name, address and phone details across trusted directories."
+    ],
+    [
+     "Review strategy",
+     "A simple system to earn more reviews and reply well."
+    ],
+    [
+     "Local schema and tracking",
+     "LocalBusiness schema and call and direction tracking."
+    ]
+   ],
+   "proc": [
+    [
+     "Local audit",
+     "I review your profile, site, listings and local competitors."
+    ],
+    [
+     "Fix the base",
+     "Profile, NAP details and on-page signals are cleaned up."
+    ],
+    [
+     "Build local pages",
+     "Service and area pages are created or improved."
+    ],
+    [
+     "Grow trust",
+     "Reviews, citations and local mentions are added."
+    ],
+    [
+     "Report",
+     "Maps rankings, calls and leads are reviewed each month."
+    ]
+   ],
+   "who": [
+    "Plumbers, roofers, electricians and home services",
+    "Clinics, dentists and law firms",
+    "Restaurants, salons and retail shops",
+    "Multi-location businesses",
+    "Service area businesses",
+    "Local brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What do local SEO services include?",
+     "They include Google Business Profile work, local keyword research, location pages, citations, reviews and tracking."
+    ],
+    [
+     "How long until I rank in Google Maps?",
+     "Many businesses see movement in six to twelve weeks. Competitive cities take longer."
+    ],
+    [
+     "Do I need a physical office?",
+     "Not always. Service area businesses can also rank, but the profile must follow Google rules."
+    ],
+    [
+     "Is local SEO different from normal SEO?",
+     "Yes. It adds map ranking factors such as proximity, profile quality, reviews and local relevance."
+    ],
+    [
+     "Can you help in more than one country?",
+     "Yes. I work with local brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh."
+    ]
+   ],
+   "rel": [
+    "google-business-profile-optimization",
+    "seo-consulting",
+    "on-page-seo-services"
+   ],
+   "short": "Win Google Maps and the local pack in your area.",
+   "defn": "Local SEO helps a business show up in Google Maps and local search results for people searching nearby, by improving the Google Business Profile, local pages, citations and reviews."
+  },
+  {
+   "slug": "google-business-profile-optimization",
+   "name": "Google Business Profile",
+   "kw": "Google Business Profile optimization",
+   "title": "Google Business Profile Optimization Services | GBP SEO | Sami Ahmed",
+   "desc": "Google Business Profile optimization to rank higher in Google Maps. Categories, services, photos, posts, reviews and compliance handled for you.",
+   "h1a": "Google Business Profile",
+   "h1b": "optimization",
+   "lead": "Your Google Business Profile is often the first thing customers see. I optimize it so you rank higher in Maps and get more calls, visits and direction requests.",
+   "intro": [
+    "A complete and active profile tells Google that your business is real, relevant and trusted. A weak profile loses clicks to competitors with better details.",
+    "I handle the setup, the cleanup and the ongoing activity, and I keep everything within Google guidelines so your listing stays safe."
+   ],
+   "inc": [
+    [
+     "Full profile audit",
+     "Name, categories, hours, links, attributes and service areas reviewed."
+    ],
+    [
+     "Category and service setup",
+     "The right primary and secondary categories and a full service list."
+    ],
+    [
+     "Photos and posts",
+     "A plan for fresh photos, updates and offers."
+    ],
+    [
+     "Q and A and products",
+     "Useful questions answered and products or services listed."
+    ],
+    [
+     "Review management",
+     "A review request flow and reply templates."
+    ],
+    [
+     "Suspension and duplicate fixes",
+     "Help with duplicates, merged listings and verification problems."
+    ]
+   ],
+   "proc": [
+    [
+     "Audit",
+     "I check what is live and what is missing."
+    ],
+    [
+     "Optimize",
+     "Every field is completed with accurate, helpful details."
+    ],
+    [
+     "Add content",
+     "Photos, posts and services are added."
+    ],
+    [
+     "Build reviews",
+     "You get a simple way to ask happy customers for reviews."
+    ],
+    [
+     "Track",
+     "Views, calls and direction requests are reviewed."
+    ]
+   ],
+   "who": [
+    "Local shops and restaurants",
+    "Clinics and professional offices",
+    "Home service companies",
+    "Multi-location brands",
+    "New businesses with no profile yet",
+    "Owners in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What is Google Business Profile optimization?",
+     "It is the work of completing and improving your Google listing so it ranks better in Maps and converts more searchers into customers."
+    ],
+    [
+     "How much does it cost?",
+     "Pricing depends on locations and effort. Message me for a custom quote."
+    ],
+    [
+     "Can you fix a suspended profile?",
+     "I can review the cause and guide the appeal, but Google makes the final decision."
+    ],
+    [
+     "Do posts and photos really help?",
+     "Fresh, real content improves engagement and trust, which supports your local results."
+    ],
+    [
+     "Will you buy fake reviews?",
+     "Never. I only use honest review requests that follow Google rules."
+    ]
+   ],
+   "rel": [
+    "local-seo-services",
+    "seo-audit-services",
+    "seo-consulting"
+   ],
+   "short": "Rank higher in Maps with a fully optimized profile.",
+   "defn": "Google Business Profile optimization is the process of completing and improving your Google listing, including categories, services, photos, posts and reviews, so it ranks higher in Maps and earns more calls."
+  },
+  {
+   "slug": "seo-consulting",
+   "name": "SEO Consulting",
+   "kw": "SEO consultant",
+   "title": "SEO Consultant & SEO Consulting Services | Data Driven SEO | Sami Ahmed",
+   "desc": "Hire an SEO consultant for data driven SEO strategy. Clear roadmap, expert guidance and hands-on help for businesses in the USA, UK, UAE, Australia and more.",
+   "h1a": "SEO consultant &",
+   "h1b": "SEO consulting services",
+   "lead": "Get a clear, data driven SEO plan from a consultant who also does the work. No guesswork, no jargon, and no long contracts.",
+   "intro": [
+    "A good SEO consultant saves you from wasting months on the wrong tasks. I study your market, your site and your competitors, then give you a plan ordered by impact.",
+    "You can use me for strategy only, for guidance with your team, or for full hands-on delivery. Either way you get honest advice and clear reports."
+   ],
+   "inc": [
+    [
+     "SEO strategy and roadmap",
+     "A 3 to 12 month plan tied to your revenue goals."
+    ],
+    [
+     "Competitor and market research",
+     "What top sites do and where you can beat them."
+    ],
+    [
+     "Keyword and topic planning",
+     "Keywords grouped by intent and mapped to pages."
+    ],
+    [
+     "Team guidance",
+     "Regular calls to unblock writers, developers and designers."
+    ],
+    [
+     "AI search planning",
+     "A plan for AI Overviews, ChatGPT and answer engines."
+    ],
+    [
+     "Reporting",
+     "Simple monthly reports on traffic, leads and next steps."
+    ]
+   ],
+   "proc": [
+    [
+     "Discovery call",
+     "We talk about your goals, market and budget."
+    ],
+    [
+     "Research",
+     "I audit your site and map the opportunity."
+    ],
+    [
+     "Roadmap",
+     "You get a prioritized plan with owners and timing."
+    ],
+    [
+     "Support",
+     "I guide or deliver the work."
+    ],
+    [
+     "Review",
+     "We measure and adjust every month."
+    ]
+   ],
+   "who": [
+    "Owners who want an expert to lead SEO",
+    "In-house teams that need direction",
+    "Agencies that need a senior second opinion",
+    "Startups planning their first SEO strategy",
+    "Ecommerce and SaaS growth teams",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What does an SEO consultant do?",
+     "An SEO consultant researches your market, finds the best opportunities, builds a plan and guides or does the work that grows organic traffic and leads."
+    ],
+    [
+     "How much do SEO consulting services cost?",
+     "It depends on scope. I offer project, monthly and hourly styles. Message me with your goals for a custom quote."
+    ],
+    [
+     "What makes your SEO data driven?",
+     "Every decision comes from search data, competitor data and your own analytics, not opinions."
+    ],
+    [
+     "Do you offer freelance SEO consulting for small business?",
+     "Yes. I work with small and local businesses as well as larger brands."
+    ],
+    [
+     "Do you guarantee rankings?",
+     "No honest consultant can. I guarantee clear work, clear reporting and steady improvement."
+    ]
+   ],
+   "rel": [
+    "seo-audit-services",
+    "technical-seo-services",
+    "generative-engine-optimization"
+   ],
+   "short": "Data driven SEO strategy from a hands-on consultant.",
+   "defn": "SEO consulting is hands-on guidance from an experienced specialist who reviews your site, sets priorities and gives a clear plan that your team or I can then carry out."
+  },
+  {
+   "slug": "technical-seo-services",
+   "name": "Technical SEO",
+   "kw": "technical SEO services",
+   "title": "Technical SEO Services | Site Speed, Crawling & Indexing | Sami Ahmed",
+   "desc": "Technical SEO services to fix crawl errors, indexing, Core Web Vitals, site speed and structure so your pages can rank and be found by search engines and AI.",
+   "h1a": "Technical SEO",
+   "h1b": "services",
+   "lead": "If search engines cannot crawl, render or trust your site, nothing else works. I fix the technical issues that hold your rankings back.",
+   "intro": [
+    "Technical SEO is the foundation. It covers how fast your pages load, how bots crawl them and whether the right pages are indexed.",
+    "I go through your site in detail, fix the problems in order of impact and work with your developer when needed. I also check that AI crawlers can read your pages."
+   ],
+   "inc": [
+    [
+     "Crawl and index audit",
+     "Robots rules, sitemaps, canonicals and index coverage."
+    ],
+    [
+     "Core Web Vitals and speed",
+     "LCP, INP and CLS fixes with image, script and cache tuning."
+    ],
+    [
+     "Site architecture",
+     "Clean URLs, depth, navigation and internal links."
+    ],
+    [
+     "Structured data",
+     "Valid schema for your page types."
+    ],
+    [
+     "Mobile and rendering",
+     "JavaScript, mobile layout and render checks."
+    ],
+    [
+     "Migration support",
+     "Safe redirects and checks for redesigns and domain moves."
+    ]
+   ],
+   "proc": [
+    [
+     "Crawl the site",
+     "A full crawl plus Search Console review."
+    ],
+    [
+     "Find and rank issues",
+     "Problems are scored by impact and effort."
+    ],
+    [
+     "Fix",
+     "I fix on WordPress or guide your developer."
+    ],
+    [
+     "Validate",
+     "Changes are tested and resubmitted."
+    ],
+    [
+     "Monitor",
+     "I watch for new errors each month."
+    ]
+   ],
+   "who": [
+    "WordPress, Shopify and custom sites",
+    "Large ecommerce catalogs",
+    "Sites with traffic drops",
+    "Sites planning a redesign or migration",
+    "Slow sites with poor Core Web Vitals",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What is technical SEO?",
+     "It is the part of SEO that makes your site fast, crawlable, secure and easy for search engines to understand."
+    ],
+    [
+     "Can you fix my site speed?",
+     "Yes. I handle the common causes such as heavy images, scripts and weak caching, and guide developers for deeper fixes."
+    ],
+    [
+     "Do you do technical SEO audits only?",
+     "Yes, I can deliver an audit only, or an audit plus fixes."
+    ],
+    [
+     "How long does it take?",
+     "Small sites take days. Large sites take a few weeks."
+    ],
+    [
+     "Will it help AI search too?",
+     "Yes. Clean HTML, schema and crawl access help AI tools read your content."
+    ]
+   ],
+   "rel": [
+    "seo-audit-services",
+    "on-page-seo-services",
+    "wordpress-website-design"
+   ],
+   "short": "Fix crawling, indexing, speed and Core Web Vitals.",
+   "defn": "Technical SEO fixes the behind-the-scenes problems that stop search engines from crawling, indexing and understanding your site, such as speed, broken links, site structure and structured data."
+  },
+  {
+   "slug": "on-page-seo-services",
+   "name": "On-Page SEO",
+   "kw": "on-page SEO services",
+   "title": "On-Page SEO Services | Page Optimization That Ranks | Sami Ahmed",
+   "desc": "On-page SEO services that optimize titles, content, headings, links, images and schema for each page so you rank higher and convert more visitors.",
+   "h1a": "On-Page SEO",
+   "h1b": "services",
+   "lead": "Make every important page easy to rank and easy to buy from. I optimize content, structure and details page by page.",
+   "intro": [
+    "On-page SEO is where rankings are won. Your page must match search intent, cover the topic well and make the next step obvious.",
+    "I work through your key pages one by one. Each page gets a target keyword set, a better structure, cleaner metadata and stronger internal links."
+   ],
+   "inc": [
+    [
+     "Keyword to page mapping",
+     "One clear target per page with supporting terms."
+    ],
+    [
+     "Title and meta rewrites",
+     "Click-worthy titles and descriptions that fit search results."
+    ],
+    [
+     "Content improvements",
+     "Better headings, answers, examples and calls to action."
+    ],
+    [
+     "Internal linking",
+     "Links that pass strength to your money pages."
+    ],
+    [
+     "Image and media SEO",
+     "Alt text, file names, size and lazy loading."
+    ],
+    [
+     "Schema and snippets",
+     "Structured data and answer blocks for rich results."
+    ]
+   ],
+   "proc": [
+    [
+     "Pick the pages",
+     "We choose pages with the most upside."
+    ],
+    [
+     "Check intent",
+     "I study what ranks and why."
+    ],
+    [
+     "Optimize",
+     "Content and metadata are improved."
+    ],
+    [
+     "Link",
+     "Internal links are added."
+    ],
+    [
+     "Measure",
+     "Rankings and clicks are reviewed and refined."
+    ]
+   ],
+   "who": [
+    "Service sites with weak page content",
+    "Blogs with pages stuck on page two",
+    "Ecommerce category and product pages",
+    "New sites launching key pages",
+    "Teams that need page by page guidance",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What is included in on-page SEO services?",
+     "Keyword mapping, title and meta rewrites, content updates, internal links, image SEO and schema for chosen pages."
+    ],
+    [
+     "How is on-page different from technical SEO?",
+     "On-page focuses on the content and elements of each page. Technical SEO focuses on how the whole site works."
+    ],
+    [
+     "Can on-page SEO move pages from page two to page one?",
+     "Often yes, because pages already near the top need small but smart improvements."
+    ],
+    [
+     "Do you rewrite my content?",
+     "I can improve it or write new copy. You choose the level."
+    ],
+    [
+     "Is it for WordPress only?",
+     "No. I optimize WordPress, Shopify, Wix and custom sites."
+    ]
+   ],
+   "rel": [
+    "technical-seo-services",
+    "seo-content-writing-services",
+    "keyword-research-services"
+   ],
+   "short": "Optimize titles, content, links and schema page by page.",
+   "defn": "On-page SEO improves the content and code of individual pages, including titles, headings, copy, internal links, images and schema, so each page matches what searchers want."
+  },
+  {
+   "slug": "seo-audit-services",
+   "name": "SEO Audit",
+   "kw": "SEO audit services",
+   "title": "SEO Audit Services | Full Website SEO Audit | Sami Ahmed",
+   "desc": "Professional SEO audit services covering technical, on-page, content, backlinks and AI search. Get a clear report and a priority fix list.",
+   "h1a": "SEO audit",
+   "h1b": "services",
+   "lead": "Know exactly what is holding your site back. I audit technical, content, links and AI search readiness, then give you a short fix list.",
+   "intro": [
+    "An SEO audit finds the real reasons your site is not growing. It checks the technical base, the quality of your pages, your backlinks and how you compare with competitors.",
+    "My audits are written in plain English. Each issue has a reason, a fix and a priority, so you know what to do first."
+   ],
+   "inc": [
+    [
+     "Technical review",
+     "Crawl, index, speed, mobile and security checks."
+    ],
+    [
+     "On-page review",
+     "Titles, headings, content depth and internal links."
+    ],
+    [
+     "Content gap analysis",
+     "Topics and keywords you are missing."
+    ],
+    [
+     "Backlink review",
+     "Link quality, risks and opportunities."
+    ],
+    [
+     "Competitor comparison",
+     "How you stack up against the top results."
+    ],
+    [
+     "AI search readiness",
+     "Schema, answers and entity signals for AI tools."
+    ]
+   ],
+   "proc": [
+    [
+     "Kickoff",
+     "You share access to your site and Search Console."
+    ],
+    [
+     "Crawl and analyze",
+     "I run the crawl and review the data."
+    ],
+    [
+     "Write the report",
+     "Findings are ranked by impact."
+    ],
+    [
+     "Walkthrough",
+     "We go through the report together."
+    ],
+    [
+     "Optional fixes",
+     "I can implement the plan if you want."
+    ]
+   ],
+   "who": [
+    "Sites with falling traffic",
+    "Businesses new to SEO",
+    "Sites before a redesign",
+    "Agencies wanting a second opinion",
+    "Ecommerce stores with indexing problems",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What does an SEO audit include?",
+     "It covers technical SEO, on-page SEO, content, backlinks, competitors and AI search readiness, with a ranked fix list."
+    ],
+    [
+     "How long does a website SEO audit take?",
+     "Most take three to seven working days, depending on size."
+    ],
+    [
+     "Do I get a report I can share with my developer?",
+     "Yes. The report is clear and includes exact steps."
+    ],
+    [
+     "Can I get a free SEO audit?",
+     "I offer a free first look. Use the offer on the home page or message me."
+    ],
+    [
+     "Is a local SEO audit different?",
+     "It adds a review of your Google Business Profile, citations and local pages."
+    ]
+   ],
+   "rel": [
+    "technical-seo-services",
+    "aeo-geo-audit",
+    "seo-consulting"
+   ],
+   "short": "A clear audit with a ranked list of fixes.",
+   "defn": "An SEO audit is a full health check of your website that finds technical, content and link problems and ranks them by impact so you know what to fix first."
+  },
+  {
+   "slug": "keyword-research-services",
+   "name": "Keyword Research",
+   "kw": "keyword research services",
+   "title": "Keyword Research Services | Intent-Based SEO Keyword Strategy | Sami Ahmed",
+   "desc": "Keyword research services that find high-value, low-competition terms and map them to pages, so you target the searches that bring leads and sales.",
+   "h1a": "Keyword research",
+   "h1b": "services",
+   "lead": "Stop guessing. I find the searches that bring real buyers and map each one to a page in your plan.",
+   "intro": [
+    "Good keyword research is the base of every SEO plan. It shows what people search, how hard it is to rank and what they want when they search it.",
+    "I go beyond search volume. I look at intent, competition, value and how AI features change the results, then group the terms into a clear plan."
+   ],
+   "inc": [
+    [
+     "Seed and competitor research",
+     "Terms from your market and your top rivals."
+    ],
+    [
+     "Intent grouping",
+     "Informational, commercial and local terms separated."
+    ],
+    [
+     "Difficulty and value scoring",
+     "Volume, difficulty and business value together."
+    ],
+    [
+     "Keyword clusters",
+     "Groups that match single pages or topic hubs."
+    ],
+    [
+     "Local and country targeting",
+     "Terms for each of your target markets."
+    ],
+    [
+     "Content roadmap",
+     "A ranked list of pages to create or improve."
+    ]
+   ],
+   "proc": [
+    [
+     "Understand the business",
+     "Services, margins and best customers."
+    ],
+    [
+     "Collect terms",
+     "Tools and search results give a wide list."
+    ],
+    [
+     "Score and cluster",
+     "Terms are scored and grouped."
+    ],
+    [
+     "Map to pages",
+     "Each cluster gets a page."
+    ],
+    [
+     "Deliver",
+     "You get a sheet and a short guide to use it."
+    ]
+   ],
+   "who": [
+    "New websites planning content",
+    "Sites that publish but get no traffic",
+    "Local businesses choosing service pages",
+    "Ecommerce stores planning categories",
+    "Teams entering new countries",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What are keyword research services?",
+     "They are a service that finds the search terms your customers use and turns them into a plan for pages and content."
+    ],
+    [
+     "What tools do you use?",
+     "I use professional SEO tools plus manual checks of the search results."
+    ],
+    [
+     "Do you research AI search prompts too?",
+     "Yes. I include the questions and prompts people use in AI tools."
+    ],
+    [
+     "What do I receive?",
+     "A keyword sheet with clusters, intent, difficulty and the page each term should target."
+    ],
+    [
+     "Can you research for other countries?",
+     "Yes. I research by country and language where needed."
+    ]
+   ],
+   "rel": [
+    "semantic-seo-services",
+    "seo-content-writing-services",
+    "on-page-seo-services"
+   ],
+   "short": "Find the searches that bring buyers and map them to pages.",
+   "defn": "Keyword research finds the words and questions your customers actually search, measures demand and competition, and maps each one to the right page."
+  },
+  {
+   "slug": "seo-content-writing-services",
+   "name": "SEO Content Writing",
+   "kw": "SEO content writing services",
+   "title": "SEO Content Writing Services | Blogs, Landing Pages & Service Pages | Sami Ahmed",
+   "desc": "SEO content writing services for blogs, service pages and landing pages. Clear, readable, researched content built to rank on Google and be cited by AI.",
+   "h1a": "SEO content writing",
+   "h1b": "services",
+   "lead": "Content that reads well, ranks well and gets cited. I write blogs, service pages and landing pages that people enjoy and search engines trust.",
+   "intro": [
+    "Good SEO content starts with search intent. It answers the question fast, then adds the depth and proof that builds trust.",
+    "I write in simple, clear English with short sentences and useful detail. Every piece follows a brief built from real keyword and competitor research."
+   ],
+   "inc": [
+    [
+     "Service and landing pages",
+     "Pages built to turn visitors into inquiries."
+    ],
+    [
+     "Blog articles",
+     "Researched posts that cover a topic fully."
+    ],
+    [
+     "Product and category copy",
+     "Clear, persuasive copy for ecommerce pages."
+    ],
+    [
+     "FAQ and answer blocks",
+     "Short answers ready for snippets and AI tools."
+    ],
+    [
+     "Content updates",
+     "Refresh old posts that lost rankings."
+    ],
+    [
+     "On-page setup",
+     "Titles, meta, headings, links and schema included."
+    ]
+   ],
+   "proc": [
+    [
+     "Brief",
+     "Keyword, intent, outline and angle are agreed."
+    ],
+    [
+     "Research",
+     "I study the top results and your own expertise."
+    ],
+    [
+     "Write",
+     "A clear draft with answers up front."
+    ],
+    [
+     "Optimize",
+     "Metadata, links and structure are added."
+    ],
+    [
+     "Revise",
+     "You review and I refine."
+    ]
+   ],
+   "who": [
+    "Service businesses needing key pages",
+    "Blogs that need steady publishing",
+    "Ecommerce brands with weak product copy",
+    "Agencies needing a reliable writer",
+    "SaaS and B2B teams",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What are SEO content writing services?",
+     "They are writing services where each piece is planned around search intent and keywords so it can rank and bring leads."
+    ],
+    [
+     "Is your content human written?",
+     "Yes. It is researched, written and edited by me, with a focus on clarity and accuracy."
+    ],
+    [
+     "How long are the articles?",
+     "Length follows the topic and the top results. It is never padded."
+    ],
+    [
+     "Do you publish on my site?",
+     "I can upload to WordPress, Shopify or Wix and set up the SEO fields."
+    ],
+    [
+     "Do you write for other countries?",
+     "Yes. I match spelling and tone for the USA, UK, UAE, Australia and Netherlands readers."
+    ]
+   ],
+   "rel": [
+    "keyword-research-services",
+    "semantic-seo-services",
+    "on-page-seo-services"
+   ],
+   "short": "Clear, researched content built to rank and convert.",
+   "defn": "SEO content writing creates articles and pages that answer real search questions clearly, so they can rank on Google and be quoted by AI tools."
+  },
+  {
+   "slug": "ecommerce-seo-services",
+   "name": "Ecommerce SEO",
+   "kw": "ecommerce SEO services",
+   "title": "Ecommerce SEO Services | Category & Product Page SEO | Sami Ahmed",
+   "desc": "Ecommerce SEO services that grow organic sales. Category and product page optimization, technical fixes, content and AI search visibility for online stores.",
+   "h1a": "Ecommerce SEO",
+   "h1b": "services",
+   "lead": "Turn search traffic into sales. I optimize categories, products and site structure so shoppers find your store first.",
+   "intro": [
+    "Online stores have special SEO problems: thousands of URLs, filters, duplicate content and thin product pages. These can waste crawl budget and hold back rankings.",
+    "I build a plan around your best sellers and highest margin lines. We fix structure, improve category and product pages and add content that matches how people shop."
+   ],
+   "inc": [
+    [
+     "Category page optimization",
+     "Content, headings and links that rank for buying terms."
+    ],
+    [
+     "Product page SEO",
+     "Titles, descriptions, images and product schema."
+    ],
+    [
+     "Faceted navigation control",
+     "Filters handled so they help and do not harm."
+    ],
+    [
+     "Technical store fixes",
+     "Duplicates, canonicals, pagination and speed."
+    ],
+    [
+     "Buying guides and blogs",
+     "Content for earlier stage shoppers."
+    ],
+    [
+     "Review and rich result setup",
+     "Stars, price and stock shown in results."
+    ]
+   ],
+   "proc": [
+    [
+     "Store audit",
+     "Crawl and review of structure and pages."
+    ],
+    [
+     "Prioritize",
+     "Focus on the highest value categories and products."
+    ],
+    [
+     "Optimize",
+     "Pages and templates are improved."
+    ],
+    [
+     "Scale",
+     "Rules are applied across the catalog."
+    ],
+    [
+     "Track",
+     "Organic revenue and rankings are reported."
+    ]
+   ],
+   "who": [
+    "Shopify, WooCommerce and Magento stores",
+    "Stores with many products",
+    "Brands with low organic sales",
+    "New stores planning structure",
+    "Stores selling in several countries",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What do ecommerce SEO services include?",
+     "They cover category and product optimization, technical fixes, content, schema and tracking for your online store."
+    ],
+    [
+     "How long does ecommerce SEO take?",
+     "Early gains can appear in two to three months. Larger gains build over six months or more."
+    ],
+    [
+     "Do you work on Shopify and WooCommerce?",
+     "Yes, and on Magento and custom stores."
+    ],
+    [
+     "Can you handle thousands of products?",
+     "Yes. I use templates and rules to scale improvements."
+    ],
+    [
+     "Will it help in AI shopping answers?",
+     "Clear product data and reviews help AI tools understand and recommend your products."
+    ]
+   ],
+   "rel": [
+    "shopify-seo-services",
+    "technical-seo-services",
+    "seo-content-writing-services"
+   ],
+   "short": "Grow organic sales for your online store.",
+   "defn": "Ecommerce SEO helps an online store earn more organic traffic and sales by improving category and product pages, site structure, speed and structured data."
+  },
+  {
+   "slug": "shopify-seo-services",
+   "name": "Shopify SEO",
+   "kw": "Shopify SEO services",
+   "title": "Shopify SEO Services | Rank Your Shopify Store | Sami Ahmed",
+   "desc": "Shopify SEO services that fix store structure, collections, product pages, speed and duplicate URLs so your Shopify store ranks and sells more.",
+   "h1a": "Shopify SEO",
+   "h1b": "services",
+   "lead": "Shopify is easy to launch and easy to get wrong for SEO. I fix the common problems and build a plan that grows organic sales.",
+   "intro": [
+    "Shopify creates duplicate URLs, uses fixed URL patterns and can slow down with too many apps. These issues are fixable with the right approach.",
+    "I optimize your collections, products, theme and apps, and I add content that matches buyer intent."
+   ],
+   "inc": [
+    [
+     "Collection page SEO",
+     "Titles, copy and structure for each collection."
+    ],
+    [
+     "Product page optimization",
+     "Descriptions, images, variants and schema."
+    ],
+    [
+     "Duplicate URL fixes",
+     "Canonical and collection URL issues handled."
+    ],
+    [
+     "Speed and app cleanup",
+     "Remove heavy apps and tune the theme."
+    ],
+    [
+     "Blog and guide content",
+     "Articles that bring in early stage shoppers."
+    ],
+    [
+     "Redirect and migration help",
+     "Safe moves from other platforms to Shopify."
+    ]
+   ],
+   "proc": [
+    [
+     "Store audit",
+     "Theme, apps, structure and content review."
+    ],
+    [
+     "Fix the base",
+     "Technical issues and templates."
+    ],
+    [
+     "Optimize pages",
+     "Collections and best sellers first."
+    ],
+    [
+     "Create content",
+     "Guides and FAQs for key topics."
+    ],
+    [
+     "Report",
+     "Traffic and sales from search are tracked."
+    ]
+   ],
+   "who": [
+    "New Shopify stores",
+    "Stores with slow themes",
+    "Stores moving from another platform",
+    "Dropshipping and DTC brands",
+    "Stores with weak collection pages",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What are Shopify SEO services?",
+     "They are services that improve how your Shopify store ranks in search through technical fixes, page optimization and content."
+    ],
+    [
+     "Is Shopify good for SEO?",
+     "Yes, when set up well. It has a solid base, but needs care with URLs, speed and content."
+    ],
+    [
+     "Do you edit my theme?",
+     "I can make safe theme edits or work with your developer."
+    ],
+    [
+     "How much does Shopify SEO cost?",
+     "It depends on store size and goals. Message me for a quote."
+    ],
+    [
+     "Can you help me migrate to Shopify?",
+     "Yes. I plan redirects and checks so rankings are protected."
+    ]
+   ],
+   "rel": [
+    "ecommerce-seo-services",
+    "shopify-website-design",
+    "technical-seo-services"
+   ],
+   "short": "Fix and grow your Shopify store in search.",
+   "defn": "Shopify SEO improves a Shopify store's structure, product and collection pages, speed and metadata so it can rank for the products customers search."
+  },
+  {
+   "slug": "wordpress-website-design",
+   "name": "WordPress Website Design",
+   "kw": "WordPress website design",
+   "title": "WordPress Website Design | SEO-Ready Custom WordPress Sites | Sami Ahmed",
+   "desc": "WordPress website design built for SEO and conversions. Fast, mobile friendly, AI-ready sites with clean structure, schema and a clear path to inquiries.",
+   "h1a": "WordPress website",
+   "h1b": "design",
+   "lead": "A website that looks sharp, loads fast and is built to rank. I design WordPress sites with SEO and conversions in mind from day one.",
+   "intro": [
+    "Many sites look good but cannot rank because they were built without SEO. I design the structure, pages and speed together so growth is easier later.",
+    "You get a clean, mobile friendly site, simple editing and a layout that guides visitors toward calling or messaging you."
+   ],
+   "inc": [
+    [
+     "SEO-first site structure",
+     "Page plan and URLs built around your keywords."
+    ],
+    [
+     "Custom design",
+     "A look that fits your brand and builds trust."
+    ],
+    [
+     "Speed and Core Web Vitals",
+     "Lightweight builds with tuned images and caching."
+    ],
+    [
+     "Conversion layout",
+     "Clear calls to action, forms and click to chat."
+    ],
+    [
+     "Schema and metadata",
+     "Set up before launch."
+    ],
+    [
+     "Training and support",
+     "Simple handover so you can edit with confidence."
+    ]
+   ],
+   "proc": [
+    [
+     "Plan",
+     "Goals, pages and keywords are agreed."
+    ],
+    [
+     "Design",
+     "Layouts are created for key pages."
+    ],
+    [
+     "Build",
+     "The site is built, tested and optimized."
+    ],
+    [
+     "Launch",
+     "Tracking, redirects and indexing are set up."
+    ],
+    [
+     "Support",
+     "I stay available for updates and SEO."
+    ]
+   ],
+   "who": [
+    "Service businesses needing a new site",
+    "Brands with an outdated or slow site",
+    "Local companies that want to rank",
+    "Consultants and agencies",
+    "Sites moving from Wix or Squarespace",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "Do you build SEO friendly WordPress websites?",
+     "Yes. SEO is part of the design from the first plan, not an add-on."
+    ],
+    [
+     "How long does a website take?",
+     "Most business sites take two to four weeks."
+    ],
+    [
+     "Which builders do you use?",
+     "I work with Elementor and lightweight themes, and also with Shopify, Wix and Laravel for other needs."
+    ],
+    [
+     "Will my site be fast on mobile?",
+     "Yes. I build for mobile first and test Core Web Vitals."
+    ],
+    [
+     "Can you redesign my existing site without losing rankings?",
+     "Yes. I keep the good URLs, set redirects and check everything before launch."
+    ]
+   ],
+   "rel": [
+    "website-design-services",
+    "wix-website-design",
+    "laravel-website-development"
+   ],
+   "short": "SEO-ready, fast and conversion focused WordPress sites.",
+   "defn": "WordPress website design builds a custom, fast and SEO-ready business website on WordPress that you can edit yourself."
+  },
+  {
+   "slug": "shopify-website-design",
+   "name": "Shopify Website Design",
+   "kw": "Shopify website design",
+   "title": "Shopify Website Design | Conversion & SEO Focused Stores | Sami Ahmed",
+   "desc": "Shopify website design for brands that want sales and search traffic. Clean, fast, mobile ready stores built with SEO and conversion in mind.",
+   "h1a": "Shopify website",
+   "h1b": "design",
+   "lead": "A Shopify store that looks premium, loads fast and is ready to rank. I design for sales and search together.",
+   "intro": [
+    "A great store needs more than a nice theme. It needs a clear structure, strong product pages and fast loading, all set up for search from the start.",
+    "I design and set up your store, then optimize it so it is ready for both shoppers and search engines."
+   ],
+   "inc": [
+    [
+     "Store structure",
+     "Collections, menus and URLs planned for SEO."
+    ],
+    [
+     "Theme customization",
+     "A clean design that matches your brand."
+    ],
+    [
+     "Product page layouts",
+     "Layouts that build trust and drive purchase."
+    ],
+    [
+     "Speed tuning",
+     "Lean apps, optimized images and tidy code."
+    ],
+    [
+     "SEO setup",
+     "Metadata, schema, redirects and analytics."
+    ],
+    [
+     "Launch support",
+     "Testing, handover and training."
+    ]
+   ],
+   "proc": [
+    [
+     "Discovery",
+     "Products, audience and goals."
+    ],
+    [
+     "Design",
+     "Key templates are designed."
+    ],
+    [
+     "Build",
+     "Store, collections and products are set up."
+    ],
+    [
+     "Optimize",
+     "Speed and SEO are tuned."
+    ],
+    [
+     "Launch and grow",
+     "Go live and plan search growth."
+    ]
+   ],
+   "who": [
+    "New brands launching a store",
+    "Stores needing a redesign",
+    "WooCommerce or Wix stores moving to Shopify",
+    "Dropshipping and DTC brands",
+    "Stores with low conversion",
+    "Brands in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "Do you design Shopify stores?",
+     "Yes. I design, build and optimize Shopify stores for sales and SEO."
+    ],
+    [
+     "Can you migrate my store to Shopify?",
+     "Yes, with redirect planning to protect rankings."
+    ],
+    [
+     "How long does a Shopify build take?",
+     "Most stores take two to five weeks, depending on size."
+    ],
+    [
+     "Do you also do Shopify SEO?",
+     "Yes. Design and SEO work well together."
+    ],
+    [
+     "Will it work well on mobile?",
+     "Yes. Mobile first design is standard."
+    ]
+   ],
+   "rel": [
+    "website-design-services",
+    "shopify-seo-services",
+    "ecommerce-seo-services"
+   ],
+   "short": "Premium, fast Shopify stores built to sell and rank.",
+   "defn": "Shopify website design builds and customizes an online store on Shopify with clean product pages, fast loading and SEO set up for sales."
+  },
+  {
+   "slug": "website-design-services",
+   "name": "Website Design Services",
+   "kw": "website design services",
+   "title": "Website Design Services | SEO-Ready WordPress, Shopify, Wix & Laravel | Sami Ahmed",
+   "desc": "Custom website design services on WordPress, Shopify, Wix and Laravel. Fast, mobile first sites built with SEO, AEO and conversions in mind for businesses worldwide.",
+   "h1a": "Website design",
+   "h1b": "services",
+   "lead": "One person for design, build and search visibility. I design websites on WordPress, Shopify, Wix or Laravel, and I plan them to rank from day one.",
+   "intro": [
+    "Most agencies design first and think about search later. By then the page structure, URLs and speed are already locked in, and fixing them costs more than building them right.",
+    "I plan your pages around the keywords your customers use, then design and build the site on the platform that fits your business. The result looks professional, loads fast and is ready for Google, Maps and AI search.",
+    "I work with small businesses, local service companies, ecommerce brands, consultants and agencies in the USA, UK, UAE, Australia, Netherlands and Bangladesh."
+   ],
+   "inc": [
+    [
+     "Platform advice",
+     "I help you choose between WordPress, Shopify, Wix and Laravel based on your goals, budget and growth plan."
+    ],
+    [
+     "SEO-first page plan",
+     "Every page gets a purpose, a target keyword and a clear place in the site structure."
+    ],
+    [
+     "Custom design",
+     "A design made for your brand and customers, not a template with your logo on it."
+    ],
+    [
+     "Mobile first build",
+     "Most visitors arrive on a phone, so layouts, buttons and forms are designed for small screens first."
+    ],
+    [
+     "Speed and Core Web Vitals",
+     "Optimized images, lean code and clean hosting setup so pages load quickly."
+    ],
+    [
+     "Conversion focused layout",
+     "Clear calls to action, trust sections, forms and click to chat so visitors become inquiries."
+    ],
+    [
+     "Schema and AI search readiness",
+     "Structured data, clear headings and answer-style content so AI tools can understand and cite your pages."
+    ],
+    [
+     "Tracking and launch",
+     "Google Analytics, Search Console, redirects and sitemap are set up before the site goes live."
+    ]
+   ],
+   "proc": [
+    [
+     "Discovery call",
+     "We talk about your business, customers, competitors and goals."
+    ],
+    [
+     "Keyword and page plan",
+     "I research search demand and map keywords to pages."
+    ],
+    [
+     "Design",
+     "Key layouts are designed and refined with your feedback."
+    ],
+    [
+     "Build",
+     "The site is built on the chosen platform and tested on all devices."
+    ],
+    [
+     "Optimize",
+     "Speed, metadata, schema and internal links are tuned."
+    ],
+    [
+     "Launch",
+     "Tracking is checked, redirects are set and the site goes live."
+    ],
+    [
+     "Support",
+     "I stay available for updates and ongoing SEO."
+    ]
+   ],
+   "who": [
+    "Small businesses that need their first professional website",
+    "Local service companies that want calls and map visibility",
+    "Ecommerce brands that need a store that sells",
+    "Companies with an outdated or slow website",
+    "Businesses moving from one platform to another",
+    "Consultants, agencies and founders in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "What website design services do you offer?",
+     "I design and build custom websites on WordPress, Shopify, Wix and Laravel, including landing pages, redesigns and migrations, all planned with SEO in mind."
+    ],
+    [
+     "Which platform is right for me?",
+     "WordPress suits most business and content sites. Shopify suits online stores. Wix suits simple sites you want to manage yourself. Laravel suits custom web applications. I will recommend one after a short call."
+    ],
+    [
+     "Are your websites SEO friendly?",
+     "Yes. Structure, speed, metadata, schema and internal links are planned during design, not added afterwards."
+    ],
+    [
+     "How long does a website take?",
+     "A small business site usually takes two to four weeks. Stores and custom builds take longer depending on size."
+    ],
+    [
+     "Can you redesign my site without losing rankings?",
+     "Yes. I keep URLs that perform, set 301 redirects and check everything in Search Console after launch."
+    ],
+    [
+     "Do you also provide SEO after launch?",
+     "Yes. Many clients continue with local SEO, AEO and GEO, content and monthly reporting."
+    ],
+    [
+     "Do you work with clients outside Bangladesh?",
+     "Yes. Most clients are in the USA, UK, UAE, Australia and the Netherlands, and I work online with clear updates."
+    ]
+   ],
+   "rel": [
+    "wordpress-website-design",
+    "shopify-website-design",
+    "wix-website-design"
+   ],
+   "short": "Custom WordPress, Shopify, Wix and Laravel sites built to rank.",
+   "defn": "Website design services plan, design and build a business website, here on WordPress, Shopify, Wix or Laravel, with SEO built in from the start."
+  },
+  {
+   "slug": "wix-website-design",
+   "name": "Wix Website Design",
+   "kw": "Wix website design",
+   "title": "Wix Website Design Services | SEO-Ready Wix Sites | Sami Ahmed",
+   "desc": "Wix website design that looks professional and is set up for SEO. Custom layouts, fast pages, mobile ready design and Wix SEO setup for small businesses.",
+   "h1a": "Wix website",
+   "h1b": "design",
+   "lead": "A Wix site that does not look like a template. I design custom Wix websites and set up the SEO basics so they can be found on Google.",
+   "intro": [
+    "Wix is popular because it is easy to manage. The problem is that many Wix sites end up looking generic and are never set up properly for search.",
+    "I design your Wix site around your brand, build clear pages for each service, and configure titles, URLs, headings, images and structured data so Google and AI search can understand it.",
+    "If you outgrow Wix later, I can also move your site to WordPress or Shopify without losing your rankings."
+   ],
+   "inc": [
+    [
+     "Custom Wix design",
+     "A layout built for your brand and services, not a default template."
+    ],
+    [
+     "Service page structure",
+     "One focused page per service or location, each with its own keyword."
+    ],
+    [
+     "Wix SEO setup",
+     "Page titles, meta descriptions, URL slugs, headings, alt text and indexing settings."
+    ],
+    [
+     "Mobile optimization",
+     "Separate mobile layout checks so text, buttons and forms work on phones."
+    ],
+    [
+     "Speed improvements",
+     "Lighter images, fewer heavy animations and clean page structure."
+    ],
+    [
+     "Wix Velo and forms",
+     "Contact forms, booking and simple custom features where needed."
+    ],
+    [
+     "Google tools setup",
+     "Search Console, Analytics and Google Business Profile connection."
+    ],
+    [
+     "Handover and training",
+     "A short guide so you can edit text and images yourself."
+    ]
+   ],
+   "proc": [
+    [
+     "Plan",
+     "Goals, pages and keywords are agreed."
+    ],
+    [
+     "Design",
+     "Layouts are created in Wix Studio or the Wix Editor."
+    ],
+    [
+     "Build",
+     "Pages, forms and content are added and tested."
+    ],
+    [
+     "SEO setup",
+     "Metadata, schema and indexing are configured."
+    ],
+    [
+     "Launch",
+     "Domain, tracking and Search Console are connected."
+    ],
+    [
+     "Support",
+     "Updates and SEO help after launch."
+    ]
+   ],
+   "who": [
+    "Small businesses that want an easy to manage site",
+    "Freelancers, coaches and consultants",
+    "Local service companies",
+    "Owners of an existing Wix site that is not ranking",
+    "Businesses that want to move away from Wix",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "Can a Wix website rank on Google?",
+     "Yes. Wix gives good control over titles, URLs, headings and schema. Rankings depend on content, structure and links, so the setup matters."
+    ],
+    [
+     "Do you use Wix Studio or the Wix Editor?",
+     "I use whichever fits the project. Wix Studio gives more design control, and the Wix Editor is simpler for owners who want to manage everything."
+    ],
+    [
+     "How much does Wix website design cost?",
+     "It depends on the number of pages and features. Share your needs and I will send a clear quote."
+    ],
+    [
+     "Can you fix SEO on my existing Wix site?",
+     "Yes. I can audit it, fix the technical and on-page problems and improve page structure."
+    ],
+    [
+     "Can you move my Wix site to WordPress or Shopify?",
+     "Yes. I plan the redirects so you keep your rankings."
+    ],
+    [
+     "Will my Wix site work well on mobile?",
+     "Yes. I check the mobile layout page by page before launch."
+    ]
+   ],
+   "rel": [
+    "website-design-services",
+    "wordpress-website-design",
+    "on-page-seo-services"
+   ],
+   "short": "Custom Wix sites with the SEO basics set up properly.",
+   "defn": "Wix website design creates a custom Wix site with clear service pages and the SEO basics set up so it can be found on Google."
+  },
+  {
+   "slug": "laravel-website-development",
+   "name": "Laravel Website Development",
+   "kw": "Laravel web development",
+   "title": "Laravel Website Development | Custom Laravel Web Apps | Sami Ahmed",
+   "desc": "Laravel website and web application development for businesses that need custom features, dashboards, portals or booking systems, built clean and SEO friendly.",
+   "h1a": "Laravel website",
+   "h1b": "development",
+   "lead": "When a template cannot do what your business needs, I build a custom Laravel website or web application that is fast, secure and ready for search.",
+   "intro": [
+    "Some projects need more than a theme: customer portals, booking systems, directories, marketplaces, dashboards or custom workflows. Laravel is a strong PHP framework for this kind of work.",
+    "I build the site with clean code and a clear page structure, and I keep SEO in mind from the start so your public pages can still rank. Many custom builds are invisible to Google because nobody planned for it. Yours will not be.",
+    "If you only need a normal business website, I will tell you honestly that WordPress is faster and cheaper."
+   ],
+   "inc": [
+    [
+     "Custom website and web app",
+     "Public site, user accounts, admin dashboard and the features your business needs."
+    ],
+    [
+     "Database and admin panel",
+     "Clean data structure and an easy admin area to manage content and records."
+    ],
+    [
+     "SEO friendly URLs and metadata",
+     "Dynamic titles, descriptions, canonical tags and clean URL patterns."
+    ],
+    [
+     "Server side rendering for search",
+     "Public pages that load fully for Google and AI crawlers."
+    ],
+    [
+     "XML sitemap and schema",
+     "Automatic sitemaps and structured data for dynamic pages."
+    ],
+    [
+     "Payment and API integrations",
+     "Payment gateways, email, WhatsApp, CRM and third party APIs."
+    ],
+    [
+     "Security and performance",
+     "Validation, authentication, caching and optimized queries."
+    ],
+    [
+     "Deployment and handover",
+     "Hosting setup, documentation and a simple guide for your team."
+    ]
+   ],
+   "proc": [
+    [
+     "Requirements",
+     "Features, users and goals are written down clearly."
+    ],
+    [
+     "Planning",
+     "Page structure, data model and keyword plan are agreed."
+    ],
+    [
+     "Design",
+     "Key screens are designed for desktop and mobile."
+    ],
+    [
+     "Development",
+     "The application is built in small steps you can review."
+    ],
+    [
+     "Testing",
+     "Functionality, speed and SEO checks before launch."
+    ],
+    [
+     "Launch and support",
+     "Deployment, monitoring and help after go live."
+    ]
+   ],
+   "who": [
+    "Businesses that need booking, portals or dashboards",
+    "Startups building a first product",
+    "Directories, marketplaces and listing sites",
+    "Companies whose template site cannot support their workflow",
+    "Agencies needing a developer for client projects",
+    "Clients in the USA, UK, UAE, Australia, Netherlands and Bangladesh"
+   ],
+   "faq": [
+    [
+     "When should I choose Laravel over WordPress?",
+     "Choose Laravel when you need custom features such as user accounts, complex workflows or a dashboard. For a normal business website, WordPress is usually the better choice."
+    ],
+    [
+     "Can a Laravel website rank on Google?",
+     "Yes, if it is built for it. I use clean URLs, server rendered pages, sitemaps, schema and fast loading."
+    ],
+    [
+     "Do you build admin dashboards?",
+     "Yes. I build admin panels to manage content, users, orders or bookings."
+    ],
+    [
+     "Can you add features to my existing Laravel site?",
+     "Yes. I can review the code, add features and fix performance or SEO issues."
+    ],
+    [
+     "How long does a Laravel project take?",
+     "Simple builds take a few weeks. Larger applications are planned in phases after we define the scope."
+    ],
+    [
+     "Do you also help with SEO after launch?",
+     "Yes. I can continue with technical SEO, content and AEO and GEO work."
+    ]
+   ],
+   "rel": [
+    "website-design-services",
+    "technical-seo-services",
+    "wordpress-website-design"
+   ],
+   "short": "Custom Laravel sites and web apps built clean and SEO friendly.",
+   "defn": "Laravel website development builds custom websites and web applications on the Laravel PHP framework, for projects that need features a normal template cannot provide."
+  }
+ ]
+}
