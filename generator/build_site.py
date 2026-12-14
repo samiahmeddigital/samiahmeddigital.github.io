@@ -604,8 +604,8 @@ PROC_STEPS = [
 def process_section(WAL):
     def row(lst): 
         def _ic(x):
-            if x == "Ubersuggest": return '<span class="tc"><i class="bi bw"><img src="/assets/brand/ubersuggest.png" alt="Ubersuggest" height="22" loading="lazy"></i></span>'
-            if x == "Looker Studio": return '<span class="tc"><i class="bi"><img src="/assets/brand/looker-studio.png" alt="" width="22" height="22" loading="lazy"></i>Looker Studio</span>'
+            if x == "Ubersuggest": return '<span class="tc"><i class="bi bw"><img src="/assets/brand/ubersuggest.png" alt="Ubersuggest" width="122" height="22" fetchpriority="low" decoding="async"></i></span>'
+            if x == "Looker Studio": return '<span class="tc"><i class="bi"><img src="/assets/brand/looker-studio.png" alt="" width="22" height="22" fetchpriority="low" decoding="async"></i>Looker Studio</span>'
             return f'<span class="tc"><i class="bi">{BRAND_ICONS[x]}</i>{esc(x)}</span>'
         chips = "".join(_ic(x) for x in lst)
         return chips + chips
