@@ -579,10 +579,11 @@ PL_L = 'M338.2 63.2L337.2 63.0L335.8 61.2L331.5 59.0L329.5 58.8L328.2 58.0L326.5
 
 CSS += """
 .tc i.bi{background:#fff;padding:0 7px;min-width:38px;width:auto;border-radius:12px}
+.tc i.bi img{height:22px;width:auto;display:block}.tc i.bi.bw{padding:0 10px}.tc:has(.bw){padding-right:10px}
 .tc i.bi svg{height:22px;width:auto;max-width:44px;display:block}
 @media(max-width:900px){.tc i.bi{min-width:30px;padding:0 5px}.tc i.bi svg{height:18px;max-width:36px}}
 """
-PROC_TOOLS_1 = ["Search Console", "GA4", "Tag Manager", "Google Ads", "Meta Ads", "Business Profile", "Semrush", "Google Maps"]
+PROC_TOOLS_1 = ["Search Console", "GA4", "Tag Manager", "Google Ads", "Meta Ads", "Business Profile", "Semrush", "Ubersuggest", "Looker Studio", "Google Maps"]
 PROC_TOOLS_2 = ["WordPress", "Elementor", "Shopify", "Wix", "Laravel", "ChatGPT", "Gemini", "Perplexity", "Claude"]
 PROC_ICONS = {
  "compass": '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
@@ -602,7 +603,11 @@ PROC_STEPS = [
 ]
 def process_section(WAL):
     def row(lst): 
-        chips = "".join(f'<span class="tc"><i class="bi">{BRAND_ICONS[x]}</i>{esc(x)}</span>' for x in lst)
+        def _ic(x):
+            if x == "Ubersuggest": return '<span class="tc"><i class="bi bw"><img src="/assets/brand/ubersuggest.png" alt="Ubersuggest" height="22" loading="lazy"></i></span>'
+            if x == "Looker Studio": return '<span class="tc"><i class="bi"><img src="/assets/brand/looker-studio.png" alt="" width="22" height="22" loading="lazy"></i>Looker Studio</span>'
+            return f'<span class="tc"><i class="bi">{BRAND_ICONS[x]}</i>{esc(x)}</span>'
+        chips = "".join(_ic(x) for x in lst)
         return chips + chips
     cards = "".join(
         f'<div class="pcd"><div class="pch"><span class="pci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{PROC_ICONS[ic]}</svg></span><b>{n}</b><h3>{esc(h)}</h3></div><p>{esc(p)}</p><div class="pct">{"".join(f"<span>{esc(c)}</span>" for c in ch)}</div></div>'
