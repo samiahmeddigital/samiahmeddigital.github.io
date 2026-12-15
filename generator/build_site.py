@@ -372,6 +372,7 @@ def pick_grid(pid):
 
 import svcdata
 from brandicons import BRAND_ICONS
+from stripicons import GENERIC_ICONS
 from svcdata import SVC, BY, GROUPS, HOME_MAP, KW_MAP, MARKETS
 CSS += """
 .pdk{background:#023125;border-radius:44px;padding:76px 44px 44px;position:relative;overflow:hidden;color:#f4ffd9}
@@ -602,6 +603,12 @@ CSS += """
 """
 JS_SD = """(function(){var el=document.getElementById('sdt');if(!el)return;if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var Q=['best SEO expert for my business','AEO expert near me','GEO consultant for AI search','LLM SEO services','AI SEO expert','how do I get cited by ChatGPT'],qi=0,ci=0,del=false;function t(){var q=Q[qi];if(!del){ci++;el.textContent=q.slice(0,ci);if(ci===q.length){del=true;return setTimeout(t,1700)}return setTimeout(t,55)}ci--;el.textContent=q.slice(0,ci);if(ci===0){del=false;qi=(qi+1)%Q.length;return setTimeout(t,350)}setTimeout(t,28)}el.textContent='';setTimeout(t,900)})();"""
 JS += JS_SD
+CSS += """
+.mt{animation-duration:70s!important;gap:34px!important}.mt span{gap:34px!important}.mt span>i.mi{margin-right:-14px}
+.mi{display:inline-flex;align-items:center;justify-content:center;height:1.05em;min-width:1.05em;padding:0 .16em;border-radius:.26em;background:#fff;flex:none}.mi svg{height:.66em;width:auto;max-width:1.5em;display:block}
+.mi.mg{background:#CDFF52;color:#023125}.mi.mg svg{height:.62em;width:.62em}
+@media(max-width:760px){.mt{animation-duration:55s!important}}
+"""
 PROC_TOOLS_1 = ["Search Console", "GA4", "Tag Manager", "Google Ads", "Meta Ads", "Business Profile", "Semrush", "Ubersuggest", "Looker Studio", "Google Maps"]
 PROC_TOOLS_2 = ["WordPress", "Elementor", "Shopify", "Wix", "Laravel", "ChatGPT", "Gemini", "Perplexity", "Claude"]
 PROC_ICONS = {
@@ -726,8 +733,11 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
     svc = "".join(f'<div class="sc2"><h3>{esc(t)}</h3><p>{esc(d)}</p><ul>{"".join(f"<li>{esc(x)}</li>" for x in b)}</ul><a class="more" href="{L(HOME_MAP[_i]+".html")}">Learn more ↗</a></div>' for _i, (t, d, b) in enumerate(SERVICES))
     cn = "".join(f'<div><h3>{esc(t)}</h3><p>{esc(d)}</p></div>' for t, d in COUNTRIES)
     kr = "".join(f'<a href="{L(KW_MAP[t]+".html")}"><span class="n">{i:02d}</span><h3>{esc(t)}</h3><p>{esc(d)}</p><span class="go">↗</span></a>' for i, (t, d) in enumerate(KW, 1))
-    words = ["Local SEO", "AI Search", "AEO", "GEO", "Website Design", "Meta Ads", "Google Ads", "Conversion Tracking", "Google Maps", "Qualified Leads"]
-    strip = "".join(f'<span>{w} <b>✦</b></span>' for w in words)
+    words = ["SEO Expert","AEO","GEO","LLM SEO","AI SEO","Local SEO","Google Maps","Search Console","GA4","Tag Manager","Google Ads","Meta Ads","Website Design","WordPress","Shopify","Wix","Laravel","ChatGPT","Gemini","Perplexity","Leads"]
+    def _mi(w):
+        if w in BRAND_ICONS: return f'<i class="mi">{BRAND_ICONS[w]}</i>'
+        return f'<i class="mi mg">{GENERIC_ICONS[w]}</i>'
+    strip = "".join(f'<span>{_mi(w)}{w} <b>✦</b></span>' for w in words)
     EMBED_VIDEO_URL = None  # set to a public YouTube/Drive embed URL to show the film inside Google Sites
     if not embed:
         _vid = '<div class="fbv" id="fbv"><video controls preload="metadata" playsinline poster="/assets/sami-brand-film.jpg" src="/assets/sami-brand-film.mp4"></video></div>'
@@ -750,7 +760,7 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
 <div class="pw"><div class="photo"><img src="{PHOTO}" alt="Sami Ahmed, SEO expert, AEO consultant and digital marketer"></div>
 <svg class="spin" viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#cp">SEO • AEO • GEO • LLM SEO • AI SEO •</textPath></text></svg>
 <div class="chip">5+ yrs<small>in digital marketing</small></div></div></div></header>
-<div class="mq"><div class="mt">{strip}{strip}{strip}{strip}</div></div>
+<div class="mq"><div class="mt">{strip}{strip}</div></div>
 <section style="padding-top:30px"><div class="dark"><div class="wrap" style="padding-block:96px">{wvblock_open}<div class="lbl">( 01 ) Why me</div><h2 class="h2">SEO that drives <em>real impact</em></h2>
 <p class="lead">Ethical, data-driven SEO built for modern search and real business growth. Websites don't fail because of effort. They fail because of the wrong strategy.</p>
 {wvblock_close}
