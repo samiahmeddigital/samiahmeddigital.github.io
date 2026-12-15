@@ -516,8 +516,8 @@ CSS += """
 /* brand override: deep green + lime, Anton */
 h1,h2,h3,.logo,.st b,.pr b,.rs-stats b,.kr h3,.ic .n,.pin-c{font-family:var(--disp)!important;font-weight:400!important;letter-spacing:.012em!important;text-transform:uppercase}
 h1,h2{line-height:1.12!important}h1.big{line-height:1.14!important}
-h1 em,h2 em,h1.big .o,.h2 em{font-family:var(--disp)!important;font-style:normal!important;font-weight:400!important;background:var(--lime)!important;color:#023125!important;-webkit-text-fill-color:#023125!important;padding:0 .14em;border-radius:.14em;box-decoration-break:clone;-webkit-box-decoration-break:clone;animation:none!important}
-.dark .h2 em,.dark h2 em{background:var(--lime)!important}
+h1 em,h2 em,h1.big .o,.h2 em{font-family:var(--disp)!important;font-style:normal!important;font-weight:400!important;background:linear-gradient(to top,transparent 5%,var(--lime) 5%,var(--lime) 44%,transparent 44%)!important;color:#023125!important;-webkit-text-fill-color:#023125!important;padding:0 .12em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone;animation:none!important}
+.dark .h2 em,.dark h2 em,.pdk h2 em,.pdh em,.cband h2 em,.cband em{background:linear-gradient(to top,transparent 5%,rgba(205,255,82,.26) 5%,rgba(205,255,82,.26) 44%,transparent 44%)!important;color:var(--lime)!important;-webkit-text-fill-color:var(--lime)!important}
 .lbl,.mt,.nav li a,.btn,small,.pg,.chip,.rs-ch span{font-family:"Barlow Condensed","Barlow",sans-serif}
 .lbl{font-size:15px!important;font-weight:700}.btn{font-size:17px;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
 .btn.dk{background:#023125;color:#CDFF52}.btn.dk:hover{background:#CDFF52;color:#023125}
@@ -533,6 +533,7 @@ CSS += """
 .ofl .ofp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%;display:block}
 @media(max-width:760px){.ofl .ofp{display:none}}
 """
+CSS += ".pin-c .pin-n{background:linear-gradient(to top,transparent 5%,var(--lime) 5%,var(--lime) 44%,transparent 44%)!important;padding:0 .2em;border-radius:3px}"
 CSS += "h1.big{font-size:clamp(34px,4.3vw,60px)!important}"
 import shutil
 import blog as BLOGM, seo as SEOM
