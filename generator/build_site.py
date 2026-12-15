@@ -347,7 +347,7 @@ if(yt){var yl=false,po=yt.querySelector('.ytp'),car=d.getElementById('car'),trk=
  po.addEventListener('click',function(e){if(yt.classList.contains('blocked'))return;e.preventDefault();ytload(true)});
  if(car){var pv=car.querySelector('.cvp'),nx=car.querySelector('.cvn');pv.addEventListener('click',function(){trk.scrollBy({left:-trk.clientWidth*.8,behavior:'smooth'})});nx.addEventListener('click',function(){trk.scrollBy({left:trk.clientWidth*.8,behavior:'smooth'})})}
  if(!rm&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();ytload(false)}},{threshold:.5}).observe(yt)}}
-var rot=d.getElementById('rot');if(rot){var FULL=rot.textContent,W=['Rank on Google','Get Cited by AI','Launch a Website That Converts','Run Smarter Ads','Generate Qualified Leads'],wi=0,ci=0,del=false;
+var rot=d.getElementById('rot');if(rot){var FULL=rot.textContent,W=['Rank on Google','Get Cited by ChatGPT and AI Overviews','Show Up in LLM Answers','Turn Searches Into Leads'],wi=0,ci=0,del=false;
 if(rm){rot.textContent=FULL}else{(function tick(){var wd=W[wi];if(!del){ci++;rot.textContent=wd.slice(0,ci);if(ci===wd.length){del=true;return setTimeout(tick,1700)}return setTimeout(tick,60)}ci--;rot.textContent=wd.slice(0,ci);if(ci===0){del=false;wi=(wi+1)%W.length;return setTimeout(tick,350)}setTimeout(tick,28)})()}}
 })();
 """.replace('__WA__', WA)
@@ -583,6 +583,17 @@ CSS += """
 .tc i.bi svg{height:22px;width:auto;max-width:44px;display:block}
 @media(max-width:900px){.tc i.bi{min-width:30px;padding:0 5px}.tc i.bi svg{height:18px;max-width:36px}}
 """
+CSS += """
+.sdm{margin:26px 0 4px;max-width:640px}.sdl{font:700 13px var(--body,Barlow),sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}
+.sdb{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid #023125;border-radius:999px;padding:14px 22px;box-shadow:6px 6px 0 #CDFF52,6px 6px 0 2px #023125;min-height:60px}
+.sdb svg{width:22px;height:22px;flex:none;color:#023125}.sdt{font-size:clamp(16px,2vw,21px);font-weight:600;color:#023125;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sdc{width:2px;height:24px;background:#023125;animation:caret .8s steps(1) infinite;flex:none}
+.sde{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.ep{font:600 13px var(--body,Barlow),sans-serif;padding:6px 13px;border-radius:999px;background:rgba(2,49,37,.07);color:#023125;border:1px solid rgba(2,49,37,.15)}
+.nw{white-space:nowrap}.hero .hi{margin:22px 0 8px}.hero .sdm{margin:18px 0 0}.hero .sde{margin-top:14px}.hero .say{margin-top:18px;min-height:0;font-size:clamp(18px,1.9vw,23px)}.hero .kws{margin-bottom:20px}.ep{display:inline-flex;align-items:center;gap:7px}.epi{display:inline-flex;width:16px;height:16px}.epi svg{width:16px;height:16px}
+@media(max-width:760px){.sdb{padding:12px 16px;box-shadow:4px 4px 0 #CDFF52,4px 4px 0 2px #023125}.sdl{font-size:12px}}
+"""
+JS_SD = """(function(){var el=document.getElementById('sdt');if(!el)return;if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var Q=['best SEO expert for my business','AEO expert near me','GEO consultant for AI search','LLM SEO services','AI SEO expert','how do I get cited by ChatGPT'],qi=0,ci=0,del=false;function t(){var q=Q[qi];if(!del){ci++;el.textContent=q.slice(0,ci);if(ci===q.length){del=true;return setTimeout(t,1700)}return setTimeout(t,55)}ci--;el.textContent=q.slice(0,ci);if(ci===0){del=false;qi=(qi+1)%Q.length;return setTimeout(t,350)}setTimeout(t,28)}el.textContent='';setTimeout(t,900)})();"""
+JS += JS_SD
 PROC_TOOLS_1 = ["Search Console", "GA4", "Tag Manager", "Google Ads", "Meta Ads", "Business Profile", "Semrush", "Ubersuggest", "Looker Studio", "Google Maps"]
 PROC_TOOLS_2 = ["WordPress", "Elementor", "Shopify", "Wix", "Laravel", "ChatGPT", "Gemini", "Perplexity", "Claude"]
 PROC_ICONS = {
@@ -718,15 +729,18 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
         _vid = ''
     wvblock_open = '<div class="wv' + ('' if _vid else ' wv1') + '"><div class="wvt">'
     wvblock_close = '</div>' + (f'<div class="wvv">{_vid}</div>' if _vid else '') + '</div>'
+    SDE = "".join(f'<b class="ep"><i class="epi">{BRAND_ICONS[x]}</i>{x}</b>' for x in ["Google","ChatGPT","Gemini","Perplexity","Claude"]) + '<b class="ep">AI Overviews</b>'
     home = f'''<header class="hero"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap hg"><div>
-<span class="badge"><i></i>Available for new projects · SEO, Websites and Paid Ads · Clients worldwide</span>
+<span class="badge"><i></i>Available for new projects · Clients worldwide</span>
 <div class="hi">Hi, I'm Sami Ahmed</div>
-<h1 class="big">SEO Expert &amp; Digital Growth Partner<br><span class="o">Google + AI Search + Websites + Paid Ads</span></h1>
-<p class="say">I help local, small, service businesses and brands <span id="rot">Rank on Google, Get Cited by AI, Launch a Website That Converts, Run Smarter Ads, Generate Qualified Leads</span></p>
-<p class="kws">Best SEO Consultant · Top-Rated SEO Specialist · Trusted AEO and GEO Expert · Data Driven Digital Marketer · Proven SEO Service · Website Design · Meta Ads · Google Ads · USA · UK · UAE · Australia · Netherlands · Bangladesh</p>
-<div class="cta"><a class="btn gd" href="{wa_link("Hi Sami, I would like a free strategy call.")}" target="_blank" rel="noopener">Book a free strategy call {ARROW}</a><a class="btn ol" href="{L("services.html")}">View my services</a><a class="btn ol" href="#" data-offer>Get a free audit</a></div></div>
+<h1 class="big">SEO Expert<br><span class="o"><span class="nw">AEO + GEO +</span> <span class="nw">LLM SEO + AI SEO</span></span></h1>
+<div class="sdm"><div class="sdl">When your customers ask AI or Google</div><div class="sdb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span id="sdt" class="sdt">best SEO expert for my business</span><i class="sdc"></i></div>
+<div class="sde">{SDE}</div></div>
+<p class="say">I make sure your brand is the answer. I help businesses <span id="rot">Rank on Google, Get Cited by ChatGPT and AI Overviews, Show Up in LLM Answers, Turn Searches Into Leads</span></p>
+<p class="kws">SEO Expert · AEO Expert · GEO Expert · LLM SEO · AI SEO · Website Design · USA · UK · UAE · Australia · Canada · Netherlands · Bangladesh</p>
+<div class="cta"><a class="btn gd" href="{wa_link("Hi Sami, I would like a free strategy call.")}" target="_blank" rel="noopener">Book a free strategy call {ARROW}</a><a class="btn ol" href="#" data-offer>Get a free audit</a><a class="btn ol" href="{L("services.html")}">View my services</a></div></div>
 <div class="pw"><div class="photo"><img src="{PHOTO}" alt="Sami Ahmed, SEO expert, AEO consultant and digital marketer"></div>
-<svg class="spin" viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#cp">SEO • AEO • GEO • ADS • WEB DESIGN •</textPath></text></svg>
+<svg class="spin" viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#cp">SEO • AEO • GEO • LLM SEO • AI SEO •</textPath></text></svg>
 <div class="chip">5+ yrs<small>in digital marketing</small></div></div></div></header>
 <div class="mq"><div class="mt">{strip}{strip}{strip}{strip}</div></div>
 <section style="padding-top:30px"><div class="dark"><div class="wrap" style="padding-block:96px">{wvblock_open}<div class="lbl">( 01 ) Why me</div><h2 class="h2">SEO that drives <em>real impact</em></h2>
