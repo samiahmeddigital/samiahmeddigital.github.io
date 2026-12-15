@@ -609,6 +609,14 @@ CSS += """
 .mi.mg{background:#CDFF52;color:#023125}.mi.mg svg{height:.62em;width:.62em}
 @media(max-width:760px){.mt{animation-duration:55s!important}}
 """
+CSS += """
+.hero .say{max-width:640px;font-weight:500}.hero .cta{margin-top:6px}
+.hpr{display:flex;flex-wrap:wrap;gap:10px 14px;margin:22px 0 10px;max-width:660px}.hpr a{display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid rgba(2,49,37,.16);border-radius:14px;background:rgba(255,255,255,.65);color:#023125;flex:1 1 180px}
+.hpr b{font-family:Anton,sans-serif;font-weight:400;font-size:30px;line-height:1;color:#023125}.hpr span{font-weight:600;font-size:13px;line-height:1.25}.hpr small{display:block;font-weight:500;opacity:.7;font-size:11px}
+.hpr a:hover{border-color:#023125;transform:translateY(-2px)}.hero .kws{font-size:13px;opacity:.75;margin:8px 0 0}
+@media(min-width:981px){.hero .hg{align-items:center}}
+@media(max-width:760px){.hpr{gap:8px}.hpr a{flex:1 1 30%;flex-direction:column;align-items:flex-start;gap:4px;padding:10px}.hpr b{font-size:26px}.hpr span{font-size:11.5px}.hpr small{display:none}}
+"""
 PROC_TOOLS_1 = ["Search Console", "GA4", "Tag Manager", "Google Ads", "Meta Ads", "Business Profile", "Semrush", "Ubersuggest", "Looker Studio", "Google Maps"]
 PROC_TOOLS_2 = ["WordPress", "Elementor", "Shopify", "Wix", "Laravel", "ChatGPT", "Gemini", "Perplexity", "Claude"]
 PROC_ICONS = {
@@ -754,9 +762,10 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
 <h1 class="big">SEO Expert<br><span class="o"><span class="nw">AEO + GEO +</span> <span class="nw">LLM SEO + AI SEO</span></span></h1>
 <div class="sdm"><div class="sdl">When your customers ask AI or Google</div><div class="sdb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span id="sdt" class="sdt">best SEO expert for my business</span><i class="sdc"></i></div>
 <div class="sde">{SDE}</div></div>
-<p class="say">I make sure your brand is the answer. I help businesses <span id="rot">Rank on Google, Get Cited by ChatGPT and AI Overviews, Show Up in LLM Answers, Turn Searches Into Leads</span></p>
-<p class="kws">SEO Expert · AEO Expert · GEO Expert · LLM SEO · AI SEO · Website Design · USA · UK · UAE · Australia · Canada · Netherlands · Bangladesh</p>
-<div class="cta"><a class="btn gd" href="{wa_link("Hi Sami, I would like a free strategy call.")}" target="_blank" rel="noopener">Book a free strategy call {ARROW}</a><a class="btn ol" href="#" data-offer>Get a free audit</a><a class="btn ol" href="{L("services.html")}">View my services</a></div></div>
+<p class="say">I make sure your brand is the answer when customers search on Google or ask AI. SEO, AEO, GEO and website design that turns visits into leads.</p>
+<div class="cta"><a class="btn gd" href="#" data-offer>Get my free audit {ARROW}</a><a class="btn ol" href="{wa_link("Hi Sami, I would like a free strategy call.")}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<div class="hpr"><a href="{L("results.html")}"><b>7.7x</b><span>clicks in 3 months<small>client Search Console</small></span></a><a href="{L("results.html")}"><b>8</b><span>ChatGPT and AI Overview wins</span></a><a href="{L("results.html")}"><b>6</b><span>markets: US, UK, UAE, AU, NL, BD</span></a></div>
+<p class="kws">SEO Expert · AEO Expert · GEO Expert · LLM SEO · AI SEO · Website Design · Free audit, no obligation</p></div>
 <div class="pw"><div class="photo"><img src="{PHOTO}" alt="Sami Ahmed, SEO expert, AEO consultant and digital marketer"></div>
 <svg class="spin" viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#cp">SEO • AEO • GEO • LLM SEO • AI SEO •</textPath></text></svg>
 <div class="chip">5+ yrs<small>in digital marketing</small></div></div></div></header>
