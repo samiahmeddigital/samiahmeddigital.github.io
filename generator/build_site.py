@@ -546,9 +546,16 @@ CSS += """
 .lt small{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:12.5px;letter-spacing:.42em;color:var(--ink);opacity:.75;padding-left:2px}
 .fg .logo{font-size:inherit}.fg .lgm{width:78px;height:68px;flex-basis:78px}.fg .lt b{font-size:26px}
 .nx-g{grid-template-columns:repeat(5,1fr)!important;gap:14px!important}
-.cband{margin:0 auto;max-width:1100px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;background:#023125;color:#f4ffd9;border-radius:28px;padding:34px 38px}
-.cband h2{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(26px,3.2vw,40px);text-transform:uppercase;margin:0 0 6px;color:#f4ffd9}.cband p{margin:0;opacity:.85;max-width:560px}
-.cband .cta{margin:0;display:flex;flex-wrap:wrap;gap:12px}
+.cband{position:relative;overflow:hidden;margin:0 auto;max-width:1100px;background:#021f17;color:#f4ffd9;border-radius:28px;padding:72px 32px 64px;text-align:center;isolation:isolate}
+.cba{position:absolute;left:50%;border-radius:50%;border:1px solid rgba(205,255,82,.16);transform:translateX(-50%);z-index:-1}
+.cba.a1{width:1500px;height:1500px;top:-230px}.cba.a2{width:1050px;height:1050px;top:-60px;border-color:rgba(205,255,82,.22)}.cba.a3{width:640px;height:640px;top:120px;border-color:rgba(205,255,82,.3)}
+.cbg{position:absolute;left:50%;bottom:-40%;width:130%;height:95%;transform:translateX(-50%);background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(205,255,82,.42),rgba(2,49,37,.55) 55%,transparent 75%);z-index:-1;filter:blur(8px)}
+.cbi{max-width:720px;margin:0 auto}.cbk{display:inline-block;font:700 13px Barlow,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#CDFF52;border:1px solid rgba(205,255,82,.4);padding:6px 14px;border-radius:99px;margin-bottom:18px}
+.cband h2{font-family:"Anton",sans-serif;font-weight:400;font-size:clamp(34px,5.6vw,68px);line-height:1.12;text-transform:uppercase;margin:0 0 14px;color:#f4ffd9}.cband p{margin:0 auto;opacity:.88;max-width:600px;font-size:clamp(16px,1.6vw,19px);line-height:1.55}
+.cband .cta{margin:28px 0 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.cband .cbo{color:#f4ffd9;border-color:rgba(244,255,217,.45);background:rgba(2,31,23,.6)}
+.cbl{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin:26px 0 0;padding:0;font-size:14px;font-weight:600;color:#cfe6d6}.cbl li::before{content:"\\2713";color:#CDFF52;margin-right:7px;font-weight:800}
+.cbq{display:inline-block;margin-top:14px;padding:8px 0;color:#CDFF52;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.cband{padding:48px 20px 44px;border-radius:22px}.cba.a1{width:900px;height:900px;top:-80px}.cba.a2{width:620px;height:620px;top:40px}.cba.a3{display:none}.cband .cta .btn{width:100%;justify-content:center}}
 .sbar{display:none}
 @media(max-width:700px){.lt b{font-size:18px}.lgm{width:54px;height:47px;flex-basis:54px}.lt small{font-size:11px;letter-spacing:.34em}
 .sbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(2,49,37,.96);backdrop-filter:blur(8px)}
@@ -712,7 +719,7 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
                 rows += f'<div class="xr"><div class="xs">{inner}<span></span></div></div>'
         return f'<section><div class="wrap"><div class="lbl">Work Experience</div><h2 class="h2">Since 2021, helping businesses <em>grow online</em></h2><div class="xl">{rows}</div></div></section>'
 
-    CBAND = f'<div class="cband"><div><h2>Not sure where to start?</h2><p>Get a free audit of your website and Google presence. I will show what is holding you back and what to fix first.</p></div><div class="cta"><a class="btn gd" href="#" data-offer>Get my free audit</a><a class="btn ol" style="color:#f4ffd9;border-color:#f4ffd9" href="{wa_link("Hi Sami, I would like a free audit of my website.")}" target="_blank" rel="noopener">WhatsApp me</a><a class="btn ol" style="color:#f4ffd9;border-color:#f4ffd9" href="{L("quote.html")}">Request a quote</a></div></div>'
+    CBAND = f'<div class="cband"><span class="cba a1"></span><span class="cba a2"></span><span class="cba a3"></span><span class="cbg"></span><div class="cbi"><div class="cbk">Free audit · No obligation</div><h2>Not sure <em>where to start?</em></h2><p>Send me your website. I will check your Google presence, AI search visibility and site basics, then show what is holding you back and what to fix first.</p><div class="cta"><a class="btn gd" href="#" data-offer>Get my free audit {ARROW}</a><a class="btn ol cbo" href="{wa_link("Hi Sami, I would like a free audit of my website.")}" target="_blank" rel="noopener">WhatsApp me</a></div><ul class="cbl"><li>Plain-English next steps</li><li>SEO, AEO, GEO and website review</li><li>No pressure, no hard sell</li></ul><a class="cbq" href="{L("quote.html")}">or request a custom quote</a></div></div>'
     out = {}
     # ---------- HOME ----------
     inds = "".join(f'<a class="ic" href="{L("quote.html")}"><span class="n">{i:02d}</span><span class="go">↗</span><h3>{esc(t)}</h3><p>{esc(d)}</p></a>' for i, (t, d) in enumerate(IND, 1))
