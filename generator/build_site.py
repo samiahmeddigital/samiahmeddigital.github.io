@@ -751,7 +751,7 @@ document.addEventListener('click',function(e){if(!h.contains(e.target))h.classLi
     home = f'''<header class="hero"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap hg"><div>
 <span class="badge"><i></i>Available for new projects · Clients worldwide</span>
 <div class="hi">Hi, I'm Sami Ahmed</div>
-<h1 class="big">SEO Expert<br><span class="o"><span class="nw">AEO + GEO +</span> <span class="nw">LLM SEO + AI SEO</span></span></h1>
+<h1 class="big">SEO Expert<br><span class="o"><span class="nw">Get Found Everywhere</span></span></h1>
 <div class="sdm"><div class="sdl">When your customers ask AI or Google</div><div class="sdb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span id="sdt" class="sdt">best SEO expert for my business</span><i class="sdc"></i></div>
 <div class="sde">{SDE}</div></div>
 <p class="say">I make sure your brand is the answer. I help businesses <span id="rot">Rank on Google, Get Cited by ChatGPT and AI Overviews, Show Up in LLM Answers, Turn Searches Into Leads</span></p>
