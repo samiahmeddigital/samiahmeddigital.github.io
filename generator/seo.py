@@ -55,7 +55,8 @@ def finalize(pages, S, posts, css, out_dir):
     m0 = re.search(r'<script type="application/ld\+json">(.*?)</script>', first, re.S)
     old = json.loads(m0.group(1)) if m0 else {}
     founder = old.get("founder", {})
-    sameas = [S["linkedin"], S["youtube"], S["linktree"]]
+    sameas = [S["linkedin"], S["youtube"], S["linktree"], S.get("instagram")]
+    sameas = [x for x in sameas if x]
     person = {"@type": "Person", "@id": base + "/#person", "name": S["person_name"], "url": base + "/about", "image": base + portrait,
               "jobTitle": "SEO Strategist and Digital Marketing Consultant", "email": S["email"], "knowsAbout": list(founder.get("knowsAbout", [])) + ["Website design", "Meta Ads", "Google Ads", "Conversion tracking", "Answer engine optimization", "Generative engine optimization"],
               "knowsLanguage": founder.get("knowsLanguage", ["English", "Bengali"]), "sameAs": sameas, "worksFor": {"@id": base + "/#business"}}
